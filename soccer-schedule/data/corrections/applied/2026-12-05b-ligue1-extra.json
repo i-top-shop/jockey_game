@@ -1,0 +1,13 @@
+{
+ "source": "2026-12-05 検証エージェントが別系統のソースで確認した追加分。収集側は標準枠からの推定(未確定扱い)だった5試合と、10月下旬の県庁要請による日程変更3試合",
+ "matches": [
+  { "league": "FL1", "matchday": 16, "home_en": "RC Strasbourg Alsace", "away_en": "Le Mans FC", "jst_date": "2027-01-17", "jst_time": "04:45", "verified": true, "source": "現地 Sat 16 Jan 20:45 CET。LFP J13-J18 番組編成 + vavel/statium 一覧" },
+  { "league": "FL1", "matchday": 16, "home_en": "OGC Nice", "away_en": "Le Havre AC", "jst_date": "2027-01-17", "jst_time": "04:45", "verified": true, "source": "現地 Sat 16 Jan 20:45 CET。LFP J13-J18 番組編成 + vavel / madeinfoot" },
+  { "league": "FL1", "matchday": 17, "home_en": "Racing Club de Lens", "away_en": "Stade Brestois 29", "jst_date": "2027-01-24", "jst_time": "04:45", "verified": true, "source": "現地 Sat 23 Jan 20:45 CET。LFP + lensois.com / madeinlens" },
+  { "league": "FL1", "matchday": 17, "home_en": "Toulouse FC", "away_en": "OGC Nice", "jst_date": "2027-01-24", "jst_time": "04:45", "verified": true, "source": "現地 Sat 23 Jan 20:45 CET。LFP + TFC公式チケットサイト / Ouest-France" },
+  { "league": "FL1", "matchday": 17, "home_en": "Le Mans FC", "away_en": "Angers SCO", "jst_date": "2027-01-24", "jst_time": "04:45", "verified": true, "source": "現地 Sat 23 Jan 20:45 CET。LFP + footmercato / parisfans / canal-supporters" },
+  { "league": "FL1", "matchday": 9, "home_en": "FC Lorient", "away_en": "Stade Brestois 29", "jst_date": "2026-11-03", "jst_time": "04:45", "verified": false, "source": "現地 Mon 2 Nov 20:45 CET に変更(消化済み)。LFP l1_article_6008, Maxifoot, Ouest-France" },
+  { "league": "FL1", "matchday": 9, "home_en": "OGC Nice", "away_en": "Stade Rennais FC 1901", "jst_date": "2026-10-31", "jst_time": "03:00", "verified": false, "source": "現地 Fri 30 Oct 19:00 CET に前倒し(消化済み)。LFP l1_article_6009, Maxifoot, AP" },
+  { "league": "FL1", "matchday": 8, "home_en": "Toulouse FC", "away_en": "ES Troyes AC", "jst_date": "2026-10-26", "jst_time": "01:15", "verified": false, "source": "現地 Sun 25 Oct 17:15 CET に変更(消化済み)。LFP l1_article_5985, Maxifoot, foot01" }
+ ]
+}

@@ -1,6 +1,6 @@
 // scripts/update*.mjs により自動生成。手で編集しないこと。
 window.SCHEDULE_DATA = {
- "generatedAt": "2026-12-05T12:10:41.098Z",
+ "generatedAt": "2026-12-05T12:55:30.550Z",
  "sample": false,
  "leagues": [
   {
@@ -3151,7 +3151,7 @@ window.SCHEDULE_DATA = {
    "home": "セレッソ大阪",
    "away": "横浜Ｆ・マリノス",
    "venue": "YANMAR HANASAKA STADIUM",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3160,7 +3160,7 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ東京",
    "away": "浦和レッズ",
    "venue": "味の素スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3169,7 +3169,7 @@ window.SCHEDULE_DATA = {
    "home": "アビスパ福岡",
    "away": "ファジアーノ岡山",
    "venue": "ベスト電器スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J2",
@@ -3178,7 +3178,7 @@ window.SCHEDULE_DATA = {
    "home": "ジュビロ磐田",
    "away": "北海道コンサドーレ札幌",
    "venue": "ヤマハスタジアム（磐田）",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3187,7 +3187,7 @@ window.SCHEDULE_DATA = {
    "home": "京都サンガF.C.",
    "away": "ＦＣ町田ゼルビア",
    "venue": "サンガスタジアム by ＫＹＯＣＥＲＡ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3205,7 +3205,7 @@ window.SCHEDULE_DATA = {
    "home": "ラージョ・バジェカーノ",
    "away": "アスレティック・ビルバオ",
    "venue": "バジェカス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3214,7 +3214,7 @@ window.SCHEDULE_DATA = {
    "home": "ジェノア",
    "away": "フィオレンティーナ",
    "venue": "ルイジ・フェッラーリス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3223,7 +3223,7 @@ window.SCHEDULE_DATA = {
    "home": "マインツ",
    "away": "レバークーゼン",
    "venue": "メーヴァ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3232,7 +3232,7 @@ window.SCHEDULE_DATA = {
    "home": "パーダーボルン",
    "away": "シュトゥットガルト",
    "venue": "ホーム・デルーフ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3241,7 +3241,7 @@ window.SCHEDULE_DATA = {
    "home": "ウニオン・ベルリン",
    "away": "エルフェアスベルク",
    "venue": "アルテ・フェルスターライ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3250,7 +3250,7 @@ window.SCHEDULE_DATA = {
    "home": "ホッフェンハイム",
    "away": "ハンブルガーＳＶ",
    "venue": "プレゼロ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3259,7 +3259,7 @@ window.SCHEDULE_DATA = {
    "home": "アウクスブルク",
    "away": "バイエルン",
    "venue": "ＷＷＫアレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3304,7 +3304,7 @@ window.SCHEDULE_DATA = {
    "home": "アラベス",
    "away": "アトレティコ・マドリード",
    "venue": "メンディソローサ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3313,7 +3313,7 @@ window.SCHEDULE_DATA = {
    "home": "リール",
    "away": "ル・アーヴル",
    "venue": "スタッド・ピエール・モーロワ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3322,7 +3322,7 @@ window.SCHEDULE_DATA = {
    "home": "インテル",
    "away": "パルマ",
    "venue": "サン・シーロ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3331,7 +3331,7 @@ window.SCHEDULE_DATA = {
    "home": "ライプツィヒ",
    "away": "フランクフルト",
    "venue": "レッドブル・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3339,7 +3339,7 @@ window.SCHEDULE_DATA = {
    "utc": "2026-10-10T16:30:00Z",
    "home": "バルセロナ",
    "away": "ヘタフェ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3357,7 +3357,7 @@ window.SCHEDULE_DATA = {
    "home": "ブレスト",
    "away": "アンジェ",
    "venue": "スタッド・フランシス・ル・ブレ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3366,7 +3366,7 @@ window.SCHEDULE_DATA = {
    "home": "ロリアン",
    "away": "パリＦＣ",
    "venue": "スタッド・デュ・ムストワール",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3375,7 +3375,7 @@ window.SCHEDULE_DATA = {
    "home": "パリ・サンジェルマン",
    "away": "ル・マン",
    "venue": "パルク・デ・プランス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3384,7 +3384,7 @@ window.SCHEDULE_DATA = {
    "home": "モナコ",
    "away": "トゥールーズ",
    "venue": "スタッド・ルイ２世",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3393,7 +3393,7 @@ window.SCHEDULE_DATA = {
    "home": "ナポリ",
    "away": "フロジノーネ",
    "venue": "スタディオ・マラドーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3402,7 +3402,7 @@ window.SCHEDULE_DATA = {
    "home": "レアル・マドリード",
    "away": "ビジャレアル",
    "venue": "サンティアゴ・ベルナベウ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3411,7 +3411,7 @@ window.SCHEDULE_DATA = {
    "home": "ジェフユナイテッド千葉",
    "away": "Ｖ・ファーレン長崎",
    "venue": "フクダ電子アリーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3420,7 +3420,7 @@ window.SCHEDULE_DATA = {
    "home": "東京ヴェルディ",
    "away": "サンフレッチェ広島",
    "venue": "味の素スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3429,7 +3429,7 @@ window.SCHEDULE_DATA = {
    "home": "水戸ホーリーホック",
    "away": "清水エスパルス",
    "venue": "水戸信用金庫スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3438,7 +3438,7 @@ window.SCHEDULE_DATA = {
    "home": "川崎フロンターレ",
    "away": "名古屋グランパス",
    "venue": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3447,7 +3447,7 @@ window.SCHEDULE_DATA = {
    "home": "コモ",
    "away": "ローマ",
    "venue": "ジュゼッペ・シニガリア",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3456,7 +3456,7 @@ window.SCHEDULE_DATA = {
    "home": "エルチェ",
    "away": "セルタ",
    "venue": "マルティネス・バレロ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3465,7 +3465,7 @@ window.SCHEDULE_DATA = {
    "home": "ニース",
    "away": "ストラスブール",
    "venue": "アリアンツ・リビエラ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3492,7 +3492,7 @@ window.SCHEDULE_DATA = {
    "home": "レッチェ",
    "away": "ボローニャ",
    "venue": "ヴィア・デル・マーレ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3501,7 +3501,7 @@ window.SCHEDULE_DATA = {
    "home": "ラツィオ",
    "away": "モンツァ",
    "venue": "スタディオ・オリンピコ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3510,7 +3510,7 @@ window.SCHEDULE_DATA = {
    "home": "ケルン",
    "away": "ボルシアＭＧ",
    "venue": "ラインエネルギーシュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3519,7 +3519,7 @@ window.SCHEDULE_DATA = {
    "home": "レアル・ソシエダ",
    "away": "デポルティボ",
    "venue": "レアレ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3528,7 +3528,7 @@ window.SCHEDULE_DATA = {
    "home": "レンヌ",
    "away": "オセール",
    "venue": "ロアゾン・パルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3537,7 +3537,7 @@ window.SCHEDULE_DATA = {
    "home": "フライブルク",
    "away": "シャルケ",
    "venue": "ヨーロッパ・パルク・シュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3555,7 +3555,7 @@ window.SCHEDULE_DATA = {
    "home": "サッスオーロ",
    "away": "ミラン",
    "venue": "マペイ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3563,7 +3563,7 @@ window.SCHEDULE_DATA = {
    "utc": "2026-10-11T16:30:00Z",
    "home": "ベティス",
    "away": "オサスナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3572,7 +3572,7 @@ window.SCHEDULE_DATA = {
    "home": "トロワ",
    "away": "マルセイユ",
    "venue": "スタッド・ド・ローブ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3581,7 +3581,7 @@ window.SCHEDULE_DATA = {
    "home": "カリアリ",
    "away": "ユヴェントス",
    "venue": "ウニポル・ドムス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3590,7 +3590,7 @@ window.SCHEDULE_DATA = {
    "home": "ラシン・サンタンデール",
    "away": "バレンシア",
    "venue": "エル・サルディネロ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3599,7 +3599,7 @@ window.SCHEDULE_DATA = {
    "home": "アタランタ",
    "away": "ヴェネツィア",
    "venue": "ジェイビス・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3608,7 +3608,7 @@ window.SCHEDULE_DATA = {
    "home": "トリノ",
    "away": "ウディネーゼ",
    "venue": "スタディオ・オリンピコ・グランデ・トリノ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3617,7 +3617,7 @@ window.SCHEDULE_DATA = {
    "home": "レバンテ",
    "away": "セビージャ",
    "venue": "シウタット・デ・バレンシア",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3635,7 +3635,7 @@ window.SCHEDULE_DATA = {
    "home": "フランクフルト",
    "away": "ケルン",
    "venue": "ドイチェ・バンク・パルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3644,7 +3644,7 @@ window.SCHEDULE_DATA = {
    "home": "ル・マン",
    "away": "トゥールーズ",
    "venue": "ＭＭＡレナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3653,7 +3653,7 @@ window.SCHEDULE_DATA = {
    "home": "フロジノーネ",
    "away": "サッスオーロ",
    "venue": "ベニート・スティルペ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3662,7 +3662,7 @@ window.SCHEDULE_DATA = {
    "home": "デポルティボ",
    "away": "レバンテ",
    "venue": "リアソール",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3671,7 +3671,7 @@ window.SCHEDULE_DATA = {
    "home": "清水エスパルス",
    "away": "ガンバ大阪",
    "venue": "ＩＡＩスタジアム日本平",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3680,7 +3680,7 @@ window.SCHEDULE_DATA = {
    "home": "東京ヴェルディ",
    "away": "ＦＣ東京",
    "venue": "味の素スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3689,7 +3689,7 @@ window.SCHEDULE_DATA = {
    "home": "ジェフユナイテッド千葉",
    "away": "横浜Ｆ・マリノス",
    "venue": "フクダ電子アリーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3698,7 +3698,7 @@ window.SCHEDULE_DATA = {
    "home": "サンフレッチェ広島",
    "away": "京都サンガF.C.",
    "venue": "エディオンピースウイング広島",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J2",
@@ -3707,7 +3707,7 @@ window.SCHEDULE_DATA = {
    "home": "北海道コンサドーレ札幌",
    "away": "ブラウブリッツ秋田",
    "venue": "大和ハウス プレミストドーム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3716,7 +3716,7 @@ window.SCHEDULE_DATA = {
    "home": "鹿島アントラーズ",
    "away": "Ｖ・ファーレン長崎",
    "venue": "メルカリスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3725,7 +3725,7 @@ window.SCHEDULE_DATA = {
    "home": "セレッソ大阪",
    "away": "川崎フロンターレ",
    "venue": "YANMAR HANASAKA STADIUM",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3734,7 +3734,7 @@ window.SCHEDULE_DATA = {
    "home": "水戸ホーリーホック",
    "away": "浦和レッズ",
    "venue": "水戸信用金庫スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3743,7 +3743,7 @@ window.SCHEDULE_DATA = {
    "home": "柏レイソル",
    "away": "名古屋グランパス",
    "venue": "三協フロンテア柏スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3761,7 +3761,7 @@ window.SCHEDULE_DATA = {
    "home": "エスパニョール",
    "away": "アトレティコ・マドリード",
    "venue": "ＲＣＤＥスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3770,7 +3770,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴェネツィア",
    "away": "ナポリ",
    "venue": "ピエルルイジ・ペンツォ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3779,7 +3779,7 @@ window.SCHEDULE_DATA = {
    "home": "ウニオン・ベルリン",
    "away": "ドルトムント",
    "venue": "アルテ・フェルスターライ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3788,7 +3788,7 @@ window.SCHEDULE_DATA = {
    "home": "ハンブルガーＳＶ",
    "away": "シュトゥットガルト",
    "venue": "フォルクスパルクシュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3797,7 +3797,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴェルダー・ブレーメン",
    "away": "パーダーボルン",
    "venue": "ヴェーザーシュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3806,7 +3806,7 @@ window.SCHEDULE_DATA = {
    "home": "エルフェアスベルク",
    "away": "アウクスブルク",
    "venue": "ウルスアパルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3815,7 +3815,7 @@ window.SCHEDULE_DATA = {
    "home": "シャルケ",
    "away": "マインツ",
    "venue": "フェルティンス・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3851,7 +3851,7 @@ window.SCHEDULE_DATA = {
    "home": "ビジャレアル",
    "away": "エルチェ",
    "venue": "エスタディオ・デ・ラ・セラミカ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3860,7 +3860,7 @@ window.SCHEDULE_DATA = {
    "home": "ストラスブール",
    "away": "パリ・サンジェルマン",
    "venue": "スタッド・ド・ラ・メノー",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3869,7 +3869,7 @@ window.SCHEDULE_DATA = {
    "home": "ボローニャ",
    "away": "インテル",
    "venue": "レナート・ダッラーラ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3878,7 +3878,7 @@ window.SCHEDULE_DATA = {
    "home": "バイエルン",
    "away": "ライプツィヒ",
    "venue": "アリアンツ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3886,7 +3886,7 @@ window.SCHEDULE_DATA = {
    "utc": "2026-10-17T16:30:00Z",
    "home": "ベティス",
    "away": "バルセロナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3904,7 +3904,7 @@ window.SCHEDULE_DATA = {
    "home": "トロワ",
    "away": "ランス",
    "venue": "スタッド・ド・ローブ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3913,7 +3913,7 @@ window.SCHEDULE_DATA = {
    "home": "リール",
    "away": "ブレスト",
    "venue": "スタッド・ピエール・モーロワ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3922,7 +3922,7 @@ window.SCHEDULE_DATA = {
    "home": "ローマ",
    "away": "ジェノア",
    "venue": "スタディオ・オリンピコ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3931,7 +3931,7 @@ window.SCHEDULE_DATA = {
    "home": "バレンシア",
    "away": "アスレティック・ビルバオ",
    "venue": "メスタージャ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3940,7 +3940,7 @@ window.SCHEDULE_DATA = {
    "home": "ファジアーノ岡山",
    "away": "ヴィッセル神戸",
    "venue": "ＪＦＥ晴れの国スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -3949,7 +3949,7 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ町田ゼルビア",
    "away": "アビスパ福岡",
    "venue": "町田ＧＩＯＮスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3958,7 +3958,7 @@ window.SCHEDULE_DATA = {
    "home": "ウディネーゼ",
    "away": "レッチェ",
    "venue": "ブルーエナジー・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3967,7 +3967,7 @@ window.SCHEDULE_DATA = {
    "home": "オサスナ",
    "away": "ラシン・サンタンデール",
    "venue": "エル・サダル",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3976,7 +3976,7 @@ window.SCHEDULE_DATA = {
    "home": "アンジェ",
    "away": "マルセイユ",
    "venue": "スタッド・レイモン・コパ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4012,7 +4012,7 @@ window.SCHEDULE_DATA = {
    "home": "フィオレンティーナ",
    "away": "コモ",
    "venue": "アルテミオ・フランキ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -4021,7 +4021,7 @@ window.SCHEDULE_DATA = {
    "home": "レバークーゼン",
    "away": "フライブルク",
    "venue": "バイアレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4030,7 +4030,7 @@ window.SCHEDULE_DATA = {
    "home": "セルタ",
    "away": "アラベス",
    "venue": "バライードス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4039,7 +4039,7 @@ window.SCHEDULE_DATA = {
    "home": "ロリアン",
    "away": "モナコ",
    "venue": "スタッド・デュ・ムストワール",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4048,7 +4048,7 @@ window.SCHEDULE_DATA = {
    "home": "パリＦＣ",
    "away": "レンヌ",
    "venue": "スタッド・ジャン・ブアン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4057,7 +4057,7 @@ window.SCHEDULE_DATA = {
    "home": "ル・アーヴル",
    "away": "オセール",
    "venue": "スタッド・オセアン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -4066,7 +4066,7 @@ window.SCHEDULE_DATA = {
    "home": "ボルシアＭＧ",
    "away": "ホッフェンハイム",
    "venue": "ボルシア・パルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4084,7 +4084,7 @@ window.SCHEDULE_DATA = {
    "home": "ミラン",
    "away": "アタランタ",
    "venue": "サン・シーロ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4093,7 +4093,7 @@ window.SCHEDULE_DATA = {
    "home": "マラガ",
    "away": "レアル・ソシエダ",
    "venue": "ラ・ロサレダ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4102,7 +4102,7 @@ window.SCHEDULE_DATA = {
    "home": "リヨン",
    "away": "ニース",
    "venue": "グルパマ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4111,7 +4111,7 @@ window.SCHEDULE_DATA = {
    "home": "ユヴェントス",
    "away": "ラツィオ",
    "venue": "アリアンツ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4120,7 +4120,7 @@ window.SCHEDULE_DATA = {
    "home": "レアル・マドリード",
    "away": "セビージャ",
    "venue": "サンティアゴ・ベルナベウ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4129,7 +4129,7 @@ window.SCHEDULE_DATA = {
    "home": "モンツァ",
    "away": "カリアリ",
    "venue": "ウ・パワー・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4138,7 +4138,7 @@ window.SCHEDULE_DATA = {
    "home": "パルマ",
    "away": "トリノ",
    "venue": "エンニオ・タルディーニ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4147,7 +4147,7 @@ window.SCHEDULE_DATA = {
    "home": "ヘタフェ",
    "away": "ラージョ・バジェカーノ",
    "venue": "コリセウム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4165,7 +4165,7 @@ window.SCHEDULE_DATA = {
    "home": "モンテディオ山形",
    "away": "北海道コンサドーレ札幌",
    "venue": "ＮＤソフトスタジアム山形",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4174,7 +4174,7 @@ window.SCHEDULE_DATA = {
    "home": "京都サンガF.C.",
    "away": "鹿島アントラーズ",
    "venue": "サンガスタジアム by ＫＹＯＣＥＲＡ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4183,7 +4183,7 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ東京",
    "away": "柏レイソル",
    "venue": "味の素スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4192,7 +4192,7 @@ window.SCHEDULE_DATA = {
    "home": "横浜Ｆ・マリノス",
    "away": "東京ヴェルディ",
    "venue": "ＭＵＦＧスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4201,7 +4201,7 @@ window.SCHEDULE_DATA = {
    "home": "清水エスパルス",
    "away": "ＦＣ町田ゼルビア",
    "venue": "ＩＡＩスタジアム日本平",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4210,7 +4210,7 @@ window.SCHEDULE_DATA = {
    "home": "川崎フロンターレ",
    "away": "ヴィッセル神戸",
    "venue": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4219,7 +4219,7 @@ window.SCHEDULE_DATA = {
    "home": "名古屋グランパス",
    "away": "セレッソ大阪",
    "venue": "豊田スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4228,7 +4228,7 @@ window.SCHEDULE_DATA = {
    "home": "アビスパ福岡",
    "away": "ガンバ大阪",
    "venue": "ベスト電器スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4237,7 +4237,7 @@ window.SCHEDULE_DATA = {
    "home": "Ｖ・ファーレン長崎",
    "away": "サンフレッチェ広島",
    "venue": "PEACE STADIUM Connected by SoftBank",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4246,7 +4246,7 @@ window.SCHEDULE_DATA = {
    "home": "ファジアーノ岡山",
    "away": "水戸ホーリーホック",
    "venue": "ＪＦＥ晴れの国スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4255,7 +4255,7 @@ window.SCHEDULE_DATA = {
    "home": "浦和レッズ",
    "away": "ジェフユナイテッド千葉",
    "venue": "埼玉スタジアム２００２",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4264,7 +4264,7 @@ window.SCHEDULE_DATA = {
    "home": "レバンテ",
    "away": "アスレティック・ビルバオ",
    "venue": "シウタット・デ・バレンシア",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -4273,7 +4273,7 @@ window.SCHEDULE_DATA = {
    "home": "シュトゥットガルト",
    "away": "ボルシアＭＧ",
    "venue": "ＭＨＰアレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4282,7 +4282,7 @@ window.SCHEDULE_DATA = {
    "home": "ブレスト",
    "away": "ニース",
    "venue": "スタッド・フランシス・ル・ブレ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4291,7 +4291,7 @@ window.SCHEDULE_DATA = {
    "home": "トリノ",
    "away": "モンツァ",
    "venue": "スタディオ・オリンピコ・グランデ・トリノ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4300,7 +4300,7 @@ window.SCHEDULE_DATA = {
    "home": "アラベス",
    "away": "マラガ",
    "venue": "メンディソローサ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4318,7 +4318,7 @@ window.SCHEDULE_DATA = {
    "home": "サンフレッチェ広島",
    "away": "清水エスパルス",
    "venue": "エディオンピースウイング広島",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4327,7 +4327,7 @@ window.SCHEDULE_DATA = {
    "home": "鹿島アントラーズ",
    "away": "柏レイソル",
    "venue": "メルカリスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4336,7 +4336,7 @@ window.SCHEDULE_DATA = {
    "home": "東京ヴェルディ",
    "away": "アビスパ福岡",
    "venue": "味の素スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4345,7 +4345,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴィッセル神戸",
    "away": "ＦＣ町田ゼルビア",
    "venue": "ノエビアスタジアム神戸",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4354,7 +4354,7 @@ window.SCHEDULE_DATA = {
    "home": "ガンバ大阪",
    "away": "京都サンガF.C.",
    "venue": "パナソニック スタジアム 吹田",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4372,7 +4372,7 @@ window.SCHEDULE_DATA = {
    "home": "ラージョ・バジェカーノ",
    "away": "エルチェ",
    "venue": "バジェカス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4381,7 +4381,7 @@ window.SCHEDULE_DATA = {
    "home": "カリアリ",
    "away": "ボローニャ",
    "venue": "ウニポル・ドムス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4390,7 +4390,7 @@ window.SCHEDULE_DATA = {
    "home": "コモ",
    "away": "サッスオーロ",
    "venue": "ジュゼッペ・シニガリア",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -4399,7 +4399,7 @@ window.SCHEDULE_DATA = {
    "home": "マインツ",
    "away": "ヴェルダー・ブレーメン",
    "venue": "メーヴァ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -4408,7 +4408,7 @@ window.SCHEDULE_DATA = {
    "home": "ケルン",
    "away": "シャルケ",
    "venue": "ラインエネルギーシュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -4417,7 +4417,7 @@ window.SCHEDULE_DATA = {
    "home": "ライプツィヒ",
    "away": "エルフェアスベルク",
    "venue": "レッドブル・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -4426,7 +4426,7 @@ window.SCHEDULE_DATA = {
    "home": "パーダーボルン",
    "away": "ハンブルガーＳＶ",
    "venue": "ホーム・デルーフ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -4435,7 +4435,7 @@ window.SCHEDULE_DATA = {
    "home": "アウクスブルク",
    "away": "ウニオン・ベルリン",
    "venue": "ＷＷＫアレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4462,16 +4462,7 @@ window.SCHEDULE_DATA = {
    "home": "ラシン・サンタンデール",
    "away": "エスパニョール",
    "venue": "エル・サルディネロ",
-   "status": "SCHEDULED"
-  },
-  {
-   "league": "FL1",
-   "matchday": 8,
-   "utc": "2026-10-24T15:15:00Z",
-   "home": "トゥールーズ",
-   "away": "トロワ",
-   "venue": "スタジアム・ド・トゥールーズ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4480,7 +4471,7 @@ window.SCHEDULE_DATA = {
    "home": "ナポリ",
    "away": "ローマ",
    "venue": "スタディオ・マラドーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -4489,7 +4480,7 @@ window.SCHEDULE_DATA = {
    "home": "ドルトムント",
    "away": "フランクフルト",
    "venue": "ジグナル・イドゥナ・パルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4498,7 +4489,7 @@ window.SCHEDULE_DATA = {
    "home": "バレンシア",
    "away": "ビジャレアル",
    "venue": "メスタージャ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4516,7 +4507,7 @@ window.SCHEDULE_DATA = {
    "home": "ランス",
    "away": "パリＦＣ",
    "venue": "スタッド・ボラール＝ドレリス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4525,7 +4516,7 @@ window.SCHEDULE_DATA = {
    "home": "ラツィオ",
    "away": "パルマ",
    "venue": "スタディオ・オリンピコ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4534,7 +4525,7 @@ window.SCHEDULE_DATA = {
    "home": "アトレティコ・マドリード",
    "away": "デポルティボ",
    "venue": "メトロポリターノ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4543,7 +4534,7 @@ window.SCHEDULE_DATA = {
    "home": "名古屋グランパス",
    "away": "横浜Ｆ・マリノス",
    "venue": "豊田スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J2",
@@ -4552,7 +4543,7 @@ window.SCHEDULE_DATA = {
    "home": "カターレ富山",
    "away": "北海道コンサドーレ札幌",
    "venue": "富山県総合運動公園陸上競技場",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4561,7 +4552,7 @@ window.SCHEDULE_DATA = {
    "home": "浦和レッズ",
    "away": "Ｖ・ファーレン長崎",
    "venue": "埼玉スタジアム２００２",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4570,7 +4561,7 @@ window.SCHEDULE_DATA = {
    "home": "セレッソ大阪",
    "away": "ジェフユナイテッド千葉",
    "venue": "YANMAR HANASAKA STADIUM",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4579,7 +4570,7 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ東京",
    "away": "水戸ホーリーホック",
    "venue": "味の素スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4588,7 +4579,7 @@ window.SCHEDULE_DATA = {
    "home": "川崎フロンターレ",
    "away": "ファジアーノ岡山",
    "venue": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4597,7 +4588,7 @@ window.SCHEDULE_DATA = {
    "home": "インテル",
    "away": "フィオレンティーナ",
    "venue": "サン・シーロ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4606,7 +4597,7 @@ window.SCHEDULE_DATA = {
    "home": "アスレティック・ビルバオ",
    "away": "ヘタフェ",
    "venue": "サン・マメス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4615,7 +4606,7 @@ window.SCHEDULE_DATA = {
    "home": "モナコ",
    "away": "リール",
    "venue": "スタッド・ルイ２世",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4660,7 +4651,7 @@ window.SCHEDULE_DATA = {
    "home": "アタランタ",
    "away": "フロジノーネ",
    "venue": "ジェイビス・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4669,7 +4660,7 @@ window.SCHEDULE_DATA = {
    "home": "ジェノア",
    "away": "ヴェネツィア",
    "venue": "ルイジ・フェッラーリス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -4678,7 +4669,7 @@ window.SCHEDULE_DATA = {
    "home": "ホッフェンハイム",
    "away": "レバークーゼン",
    "venue": "プレゼロ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4687,7 +4678,16 @@ window.SCHEDULE_DATA = {
    "home": "セルタ",
    "away": "ベティス",
    "venue": "バライードス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 8,
+   "utc": "2026-10-25T16:15:00Z",
+   "home": "トゥールーズ",
+   "away": "トロワ",
+   "venue": "スタジアム・ド・トゥールーズ",
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4696,7 +4696,7 @@ window.SCHEDULE_DATA = {
    "home": "マルセイユ",
    "away": "ル・アーヴル",
    "venue": "スタッド・ヴェロドローム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4705,7 +4705,7 @@ window.SCHEDULE_DATA = {
    "home": "レンヌ",
    "away": "ストラスブール",
    "venue": "ロアゾン・パルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4714,7 +4714,7 @@ window.SCHEDULE_DATA = {
    "home": "アンジェ",
    "away": "ロリアン",
    "venue": "スタッド・レイモン・コパ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4723,7 +4723,7 @@ window.SCHEDULE_DATA = {
    "home": "オセール",
    "away": "ル・マン",
    "venue": "スタッド・アベ・デシャン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -4732,7 +4732,7 @@ window.SCHEDULE_DATA = {
    "home": "フライブルク",
    "away": "バイエルン",
    "venue": "ヨーロッパ・パルク・シュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4750,7 +4750,7 @@ window.SCHEDULE_DATA = {
    "home": "レッチェ",
    "away": "ユヴェントス",
    "venue": "ヴィア・デル・マーレ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4759,16 +4759,7 @@ window.SCHEDULE_DATA = {
    "home": "レアル・ソシエダ",
    "away": "レバンテ",
    "venue": "レアレ・アレーナ",
-   "status": "SCHEDULED"
-  },
-  {
-   "league": "FL1",
-   "matchday": 8,
-   "utc": "2026-10-25T19:45:00Z",
-   "home": "パリ・サンジェルマン",
-   "away": "リヨン",
-   "venue": "パルク・デ・プランス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4777,7 +4768,7 @@ window.SCHEDULE_DATA = {
    "home": "ウディネーゼ",
    "away": "ミラン",
    "venue": "ブルーエナジー・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4785,7 +4776,16 @@ window.SCHEDULE_DATA = {
    "utc": "2026-10-25T20:00:00Z",
    "home": "バルセロナ",
    "away": "レアル・マドリード",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 8,
+   "utc": "2026-10-26T19:30:00Z",
+   "home": "パリ・サンジェルマン",
+   "away": "リヨン",
+   "venue": "パルク・デ・プランス",
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4794,7 +4794,7 @@ window.SCHEDULE_DATA = {
    "home": "セビージャ",
    "away": "オサスナ",
    "venue": "ラモン・サンチェス・ピスフアン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4803,7 +4803,7 @@ window.SCHEDULE_DATA = {
    "home": "サッスオーロ",
    "away": "ラツィオ",
    "venue": "マペイ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4812,7 +4812,7 @@ window.SCHEDULE_DATA = {
    "home": "ローマ",
    "away": "カリアリ",
    "venue": "スタディオ・オリンピコ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4821,7 +4821,7 @@ window.SCHEDULE_DATA = {
    "home": "トリノ",
    "away": "コモ",
    "venue": "スタディオ・オリンピコ・グランデ・トリノ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4830,7 +4830,7 @@ window.SCHEDULE_DATA = {
    "home": "ミラン",
    "away": "ボローニャ",
    "venue": "サン・シーロ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4839,7 +4839,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴェネツィア",
    "away": "インテル",
    "venue": "ピエルルイジ・ペンツォ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4848,7 +4848,7 @@ window.SCHEDULE_DATA = {
    "home": "パルマ",
    "away": "ウディネーゼ",
    "venue": "エンニオ・タルディーニ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4857,7 +4857,7 @@ window.SCHEDULE_DATA = {
    "home": "ジェノア",
    "away": "ユヴェントス",
    "venue": "ルイジ・フェッラーリス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4866,7 +4866,7 @@ window.SCHEDULE_DATA = {
    "home": "モンツァ",
    "away": "ナポリ",
    "venue": "ウ・パワー・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4875,7 +4875,7 @@ window.SCHEDULE_DATA = {
    "home": "フロジノーネ",
    "away": "レッチェ",
    "venue": "ベニート・スティルペ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4884,7 +4884,7 @@ window.SCHEDULE_DATA = {
    "home": "フィオレンティーナ",
    "away": "アタランタ",
    "venue": "アルテミオ・フランキ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4893,7 +4893,16 @@ window.SCHEDULE_DATA = {
    "home": "ル・アーヴル",
    "away": "パリ・サンジェルマン",
    "venue": "スタッド・オセアン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 9,
+   "utc": "2026-10-30T18:00:00Z",
+   "home": "ニース",
+   "away": "レンヌ",
+   "venue": "アリアンツ・リビエラ",
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -4902,7 +4911,7 @@ window.SCHEDULE_DATA = {
    "home": "エルフェアスベルク",
    "away": "マインツ",
    "venue": "ウルスアパルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4911,7 +4920,7 @@ window.SCHEDULE_DATA = {
    "home": "ビジャレアル",
    "away": "エスパニョール",
    "venue": "エスタディオ・デ・ラ・セラミカ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4920,7 +4929,7 @@ window.SCHEDULE_DATA = {
    "home": "リール",
    "away": "ランス",
    "venue": "スタッド・ピエール・モーロワ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J2",
@@ -4929,7 +4938,7 @@ window.SCHEDULE_DATA = {
    "home": "北海道コンサドーレ札幌",
    "away": "湘南ベルマーレ",
    "venue": "札幌厚別公園競技場",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4938,7 +4947,7 @@ window.SCHEDULE_DATA = {
    "home": "ファジアーノ岡山",
    "away": "ＦＣ東京",
    "venue": "ＪＦＥ晴れの国スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4947,7 +4956,7 @@ window.SCHEDULE_DATA = {
    "home": "京都サンガF.C.",
    "away": "清水エスパルス",
    "venue": "サンガスタジアム by ＫＹＯＣＥＲＡ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4956,7 +4965,7 @@ window.SCHEDULE_DATA = {
    "home": "水戸ホーリーホック",
    "away": "サンフレッチェ広島",
    "venue": "水戸信用金庫スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4965,7 +4974,7 @@ window.SCHEDULE_DATA = {
    "home": "鹿島アントラーズ",
    "away": "セレッソ大阪",
    "venue": "メルカリスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4974,7 +4983,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴィッセル神戸",
    "away": "名古屋グランパス",
    "venue": "ノエビアスタジアム神戸",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4983,7 +4992,7 @@ window.SCHEDULE_DATA = {
    "home": "柏レイソル",
    "away": "浦和レッズ",
    "venue": "三協フロンテア柏スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5001,7 +5010,7 @@ window.SCHEDULE_DATA = {
    "home": "レバンテ",
    "away": "アトレティコ・マドリード",
    "venue": "シウタット・デ・バレンシア",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5010,7 +5019,7 @@ window.SCHEDULE_DATA = {
    "home": "ボローニャ",
    "away": "モンツァ",
    "venue": "レナート・ダッラーラ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5019,7 +5028,7 @@ window.SCHEDULE_DATA = {
    "home": "ボルシアＭＧ",
    "away": "パーダーボルン",
    "venue": "ボルシア・パルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5028,7 +5037,7 @@ window.SCHEDULE_DATA = {
    "home": "シャルケ",
    "away": "ライプツィヒ",
    "venue": "フェルティンス・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5037,7 +5046,7 @@ window.SCHEDULE_DATA = {
    "home": "アウクスブルク",
    "away": "フライブルク",
    "venue": "ＷＷＫアレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5046,7 +5055,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴェルダー・ブレーメン",
    "away": "ホッフェンハイム",
    "venue": "ヴェーザーシュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5055,7 +5064,7 @@ window.SCHEDULE_DATA = {
    "home": "レバークーゼン",
    "away": "シュトゥットガルト",
    "venue": "バイアレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5109,16 +5118,7 @@ window.SCHEDULE_DATA = {
    "home": "ラージョ・バジェカーノ",
    "away": "セルタ",
    "venue": "バジェカス",
-   "status": "SCHEDULED"
-  },
-  {
-   "league": "FL1",
-   "matchday": 9,
-   "utc": "2026-10-31T16:15:00Z",
-   "home": "ニース",
-   "away": "レンヌ",
-   "venue": "アリアンツ・リビエラ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5127,7 +5127,7 @@ window.SCHEDULE_DATA = {
    "home": "ウディネーゼ",
    "away": "ローマ",
    "venue": "ブルーエナジー・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5136,7 +5136,7 @@ window.SCHEDULE_DATA = {
    "home": "バイエルン",
    "away": "ドルトムント",
    "venue": "アリアンツ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -5144,7 +5144,7 @@ window.SCHEDULE_DATA = {
    "utc": "2026-10-31T17:30:00Z",
    "home": "ベティス",
    "away": "マラガ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5159,28 +5159,10 @@ window.SCHEDULE_DATA = {
    "league": "FL1",
    "matchday": 9,
    "utc": "2026-10-31T19:45:00Z",
-   "home": "リヨン",
-   "away": "アンジェ",
-   "venue": "グルパマ・スタジアム",
-   "status": "SCHEDULED"
-  },
-  {
-   "league": "FL1",
-   "matchday": 9,
-   "utc": "2026-10-31T19:45:00Z",
-   "home": "ロリアン",
-   "away": "ブレスト",
-   "venue": "スタッド・デュ・ムストワール",
-   "status": "SCHEDULED"
-  },
-  {
-   "league": "FL1",
-   "matchday": 9,
-   "utc": "2026-10-31T19:45:00Z",
    "home": "トロワ",
    "away": "ル・マン",
    "venue": "スタッド・ド・ローブ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5189,7 +5171,7 @@ window.SCHEDULE_DATA = {
    "home": "ミラン",
    "away": "インテル",
    "venue": "サン・シーロ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -5197,7 +5179,7 @@ window.SCHEDULE_DATA = {
    "utc": "2026-10-31T20:00:00Z",
    "home": "バルセロナ",
    "away": "アラベス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5215,7 +5197,7 @@ window.SCHEDULE_DATA = {
    "home": "横浜Ｆ・マリノス",
    "away": "川崎フロンターレ",
    "venue": "日産スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5224,7 +5206,7 @@ window.SCHEDULE_DATA = {
    "home": "Ｖ・ファーレン長崎",
    "away": "東京ヴェルディ",
    "venue": "PEACE STADIUM Connected by SoftBank",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5233,7 +5215,7 @@ window.SCHEDULE_DATA = {
    "home": "ジェフユナイテッド千葉",
    "away": "アビスパ福岡",
    "venue": "フクダ電子アリーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5242,7 +5224,7 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ町田ゼルビア",
    "away": "ガンバ大阪",
    "venue": "町田ＧＩＯＮスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5251,7 +5233,7 @@ window.SCHEDULE_DATA = {
    "home": "コモ",
    "away": "ヴェネツィア",
    "venue": "ジュゼッペ・シニガリア",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -5260,7 +5242,7 @@ window.SCHEDULE_DATA = {
    "home": "ヘタフェ",
    "away": "セビージャ",
    "venue": "コリセウム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5269,7 +5251,7 @@ window.SCHEDULE_DATA = {
    "home": "ストラスブール",
    "away": "オセール",
    "venue": "スタッド・ド・ラ・メノー",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5278,7 +5260,7 @@ window.SCHEDULE_DATA = {
    "home": "フロジノーネ",
    "away": "トリノ",
    "venue": "ベニート・スティルペ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5287,7 +5269,7 @@ window.SCHEDULE_DATA = {
    "home": "ラツィオ",
    "away": "カリアリ",
    "venue": "スタディオ・オリンピコ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5296,7 +5278,7 @@ window.SCHEDULE_DATA = {
    "home": "ウニオン・ベルリン",
    "away": "ケルン",
    "venue": "アルテ・フェルスターライ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -5305,7 +5287,16 @@ window.SCHEDULE_DATA = {
    "home": "ラシン・サンタンデール",
    "away": "レアル・マドリード",
    "venue": "エル・サルディネロ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 9,
+   "utc": "2026-11-01T16:15:00Z",
+   "home": "リヨン",
+   "away": "アンジェ",
+   "venue": "グルパマ・スタジアム",
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5314,7 +5305,7 @@ window.SCHEDULE_DATA = {
    "home": "パリＦＣ",
    "away": "モナコ",
    "venue": "スタッド・ジャン・ブアン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5323,7 +5314,7 @@ window.SCHEDULE_DATA = {
    "home": "フランクフルト",
    "away": "ハンブルガーＳＶ",
    "venue": "ドイチェ・バンク・パルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5341,7 +5332,7 @@ window.SCHEDULE_DATA = {
    "home": "レッチェ",
    "away": "ジェノア",
    "venue": "ヴィア・デル・マーレ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -5350,7 +5341,7 @@ window.SCHEDULE_DATA = {
    "home": "エルチェ",
    "away": "バレンシア",
    "venue": "マルティネス・バレロ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5359,7 +5350,7 @@ window.SCHEDULE_DATA = {
    "home": "マルセイユ",
    "away": "トゥールーズ",
    "venue": "スタッド・ヴェロドローム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5368,7 +5359,7 @@ window.SCHEDULE_DATA = {
    "home": "ユヴェントス",
    "away": "ナポリ",
    "venue": "アリアンツ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -5377,7 +5368,7 @@ window.SCHEDULE_DATA = {
    "home": "アスレティック・ビルバオ",
    "away": "レアル・ソシエダ",
    "venue": "サン・マメス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5386,7 +5377,16 @@ window.SCHEDULE_DATA = {
    "home": "サッスオーロ",
    "away": "フィオレンティーナ",
    "venue": "マペイ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 9,
+   "utc": "2026-11-02T19:45:00Z",
+   "home": "ロリアン",
+   "away": "ブレスト",
+   "venue": "スタッド・デュ・ムストワール",
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5395,7 +5395,7 @@ window.SCHEDULE_DATA = {
    "home": "アタランタ",
    "away": "パルマ",
    "venue": "ジェイビス・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -5404,7 +5404,7 @@ window.SCHEDULE_DATA = {
    "home": "デポルティボ",
    "away": "オサスナ",
    "venue": "リアソール",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5422,7 +5422,7 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ今治",
    "away": "北海道コンサドーレ札幌",
    "venue": "アシックス里山スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5431,7 +5431,7 @@ window.SCHEDULE_DATA = {
    "home": "ハンブルガーＳＶ",
    "away": "ボルシアＭＧ",
    "venue": "フォルクスパルクシュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5440,7 +5440,7 @@ window.SCHEDULE_DATA = {
    "home": "トゥールーズ",
    "away": "ストラスブール",
    "venue": "スタジアム・ド・トゥールーズ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5449,7 +5449,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴェネツィア",
    "away": "ウディネーゼ",
    "venue": "ピエルルイジ・ペンツォ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5467,7 +5467,7 @@ window.SCHEDULE_DATA = {
    "home": "清水エスパルス",
    "away": "東京ヴェルディ",
    "venue": "ＩＡＩスタジアム日本平",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5476,7 +5476,7 @@ window.SCHEDULE_DATA = {
    "home": "横浜Ｆ・マリノス",
    "away": "ファジアーノ岡山",
    "venue": "日産スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5485,7 +5485,7 @@ window.SCHEDULE_DATA = {
    "home": "名古屋グランパス",
    "away": "京都サンガF.C.",
    "venue": "豊田スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5494,7 +5494,7 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ東京",
    "away": "鹿島アントラーズ",
    "venue": "味の素スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5503,7 +5503,7 @@ window.SCHEDULE_DATA = {
    "home": "アビスパ福岡",
    "away": "Ｖ・ファーレン長崎",
    "venue": "ベスト電器スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5512,7 +5512,7 @@ window.SCHEDULE_DATA = {
    "home": "柏レイソル",
    "away": "川崎フロンターレ",
    "venue": "三協フロンテア柏スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5530,7 +5530,7 @@ window.SCHEDULE_DATA = {
    "home": "カリアリ",
    "away": "フロジノーネ",
    "venue": "ウニポル・ドムス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5539,7 +5539,7 @@ window.SCHEDULE_DATA = {
    "home": "トリノ",
    "away": "レッチェ",
    "venue": "スタディオ・オリンピコ・グランデ・トリノ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5548,7 +5548,7 @@ window.SCHEDULE_DATA = {
    "home": "ライプツィヒ",
    "away": "アウクスブルク",
    "venue": "レッドブル・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5557,7 +5557,7 @@ window.SCHEDULE_DATA = {
    "home": "ドルトムント",
    "away": "エルフェアスベルク",
    "venue": "ジグナル・イドゥナ・パルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5566,7 +5566,7 @@ window.SCHEDULE_DATA = {
    "home": "マインツ",
    "away": "バイエルン",
    "venue": "メーヴァ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5575,7 +5575,7 @@ window.SCHEDULE_DATA = {
    "home": "パーダーボルン",
    "away": "フランクフルト",
    "venue": "ホーム・デルーフ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5602,7 +5602,7 @@ window.SCHEDULE_DATA = {
    "home": "オセール",
    "away": "パリＦＣ",
    "venue": "スタッド・アベ・デシャン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5611,7 +5611,7 @@ window.SCHEDULE_DATA = {
    "home": "パルマ",
    "away": "ボローニャ",
    "venue": "エンニオ・タルディーニ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5620,7 +5620,7 @@ window.SCHEDULE_DATA = {
    "home": "シュトゥットガルト",
    "away": "ヴェルダー・ブレーメン",
    "venue": "ＭＨＰアレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5638,7 +5638,7 @@ window.SCHEDULE_DATA = {
    "home": "パリ・サンジェルマン",
    "away": "トロワ",
    "venue": "パルク・デ・プランス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5647,7 +5647,7 @@ window.SCHEDULE_DATA = {
    "home": "ローマ",
    "away": "サッスオーロ",
    "venue": "スタディオ・オリンピコ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J2",
@@ -5656,7 +5656,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴァンラーレ八戸",
    "away": "北海道コンサドーレ札幌",
    "venue": "プライフーズスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5665,7 +5665,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴィッセル神戸",
    "away": "浦和レッズ",
    "venue": "ＭＵＦＧスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5674,7 +5674,7 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ町田ゼルビア",
    "away": "サンフレッチェ広島",
    "venue": "町田ＧＩＯＮスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5683,7 +5683,7 @@ window.SCHEDULE_DATA = {
    "home": "ガンバ大阪",
    "away": "セレッソ大阪",
    "venue": "パナソニック スタジアム 吹田",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5692,7 +5692,7 @@ window.SCHEDULE_DATA = {
    "home": "ジェフユナイテッド千葉",
    "away": "水戸ホーリーホック",
    "venue": "フクダ電子アリーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5701,7 +5701,7 @@ window.SCHEDULE_DATA = {
    "home": "ナポリ",
    "away": "ラツィオ",
    "venue": "スタディオ・マラドーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5710,7 +5710,7 @@ window.SCHEDULE_DATA = {
    "home": "レンヌ",
    "away": "リール",
    "venue": "ロアゾン・パルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -5719,7 +5719,7 @@ window.SCHEDULE_DATA = {
    "home": "エルチェ",
    "away": "ベティス",
    "venue": "マルティネス・バレロ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -5729,7 +5729,7 @@ window.SCHEDULE_DATA = {
    "home": "オサスナ",
    "away": "アスレティック・ビルバオ",
    "venue": "エル・サダル",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -5739,7 +5739,7 @@ window.SCHEDULE_DATA = {
    "home": "セビージャ",
    "away": "アラベス",
    "venue": "ラモン・サンチェス・ピスフアン",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -5749,7 +5749,7 @@ window.SCHEDULE_DATA = {
    "home": "バレンシア",
    "away": "レアル・マドリード",
    "venue": "メスタージャ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -5759,7 +5759,7 @@ window.SCHEDULE_DATA = {
    "home": "セルタ",
    "away": "レバンテ",
    "venue": "バライードス",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -5769,7 +5769,7 @@ window.SCHEDULE_DATA = {
    "home": "レアル・ソシエダ",
    "away": "ラージョ・バジェカーノ",
    "venue": "レアレ・アレーナ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -5779,7 +5779,7 @@ window.SCHEDULE_DATA = {
    "home": "マラガ",
    "away": "ラシン・サンタンデール",
    "venue": "ラ・ロサレダ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -5789,7 +5789,7 @@ window.SCHEDULE_DATA = {
    "home": "エスパニョール",
    "away": "デポルティボ",
    "venue": "ＲＣＤＥスタジアム",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -5799,7 +5799,7 @@ window.SCHEDULE_DATA = {
    "home": "アトレティコ・マドリード",
    "away": "バルセロナ",
    "venue": "メトロポリターノ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -5809,7 +5809,7 @@ window.SCHEDULE_DATA = {
    "home": "ビジャレアル",
    "away": "ヘタフェ",
    "venue": "エスタディオ・デ・ラ・セラミカ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -5855,7 +5855,7 @@ window.SCHEDULE_DATA = {
    "home": "ジェノア",
    "away": "ミラン",
    "venue": "ルイジ・フェッラーリス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5864,7 +5864,7 @@ window.SCHEDULE_DATA = {
    "home": "モンツァ",
    "away": "アタランタ",
    "venue": "ウ・パワー・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5873,7 +5873,7 @@ window.SCHEDULE_DATA = {
    "home": "ケルン",
    "away": "レバークーゼン",
    "venue": "ラインエネルギーシュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5882,7 +5882,7 @@ window.SCHEDULE_DATA = {
    "home": "ル・マン",
    "away": "モナコ",
    "venue": "ＭＭＡレナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5891,7 +5891,7 @@ window.SCHEDULE_DATA = {
    "home": "ブレスト",
    "away": "リヨン",
    "venue": "スタッド・フランシス・ル・ブレ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5900,7 +5900,7 @@ window.SCHEDULE_DATA = {
    "home": "ル・アーヴル",
    "away": "ロリアン",
    "venue": "スタッド・オセアン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5909,7 +5909,7 @@ window.SCHEDULE_DATA = {
    "home": "アンジェ",
    "away": "ニース",
    "venue": "スタッド・レイモン・コパ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5918,7 +5918,7 @@ window.SCHEDULE_DATA = {
    "home": "フライブルク",
    "away": "ウニオン・ベルリン",
    "venue": "ヨーロッパ・パルク・シュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5936,7 +5936,7 @@ window.SCHEDULE_DATA = {
    "home": "インテル",
    "away": "コモ",
    "venue": "サン・シーロ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -5945,7 +5945,7 @@ window.SCHEDULE_DATA = {
    "home": "ホッフェンハイム",
    "away": "シャルケ",
    "venue": "プレゼロ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5954,7 +5954,7 @@ window.SCHEDULE_DATA = {
    "home": "ランス",
    "away": "マルセイユ",
    "venue": "スタッド・ボラール＝ドレリス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5963,7 +5963,7 @@ window.SCHEDULE_DATA = {
    "home": "フィオレンティーナ",
    "away": "ユヴェントス",
    "venue": "アルテミオ・フランキ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J2",
@@ -5972,7 +5972,7 @@ window.SCHEDULE_DATA = {
    "home": "北海道コンサドーレ札幌",
    "away": "サガン鳥栖",
    "venue": "札幌厚別公園競技場",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5981,7 +5981,7 @@ window.SCHEDULE_DATA = {
    "home": "鹿島アントラーズ",
    "away": "清水エスパルス",
    "venue": "メルカリスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5990,7 +5990,7 @@ window.SCHEDULE_DATA = {
    "home": "柏レイソル",
    "away": "ジェフユナイテッド千葉",
    "venue": "三協フロンテア柏スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5999,7 +5999,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴィッセル神戸",
    "away": "水戸ホーリーホック",
    "venue": "ノエビアスタジアム神戸",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6008,7 +6008,7 @@ window.SCHEDULE_DATA = {
    "home": "バイエルン",
    "away": "ケルン",
    "venue": "アリアンツ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6017,7 +6017,7 @@ window.SCHEDULE_DATA = {
    "home": "トロワ",
    "away": "ル・アーヴル",
    "venue": "スタッド・ド・ローブ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6026,7 +6026,7 @@ window.SCHEDULE_DATA = {
    "home": "京都サンガF.C.",
    "away": "浦和レッズ",
    "venue": "サンガスタジアム by ＫＹＯＣＥＲＡ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6035,7 +6035,7 @@ window.SCHEDULE_DATA = {
    "home": "東京ヴェルディ",
    "away": "名古屋グランパス",
    "venue": "味の素スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6044,7 +6044,7 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ町田ゼルビア",
    "away": "Ｖ・ファーレン長崎",
    "venue": "町田ＧＩＯＮスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6053,7 +6053,7 @@ window.SCHEDULE_DATA = {
    "home": "サンフレッチェ広島",
    "away": "横浜Ｆ・マリノス",
    "venue": "エディオンピースウイング広島",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J2",
@@ -6062,7 +6062,7 @@ window.SCHEDULE_DATA = {
    "home": "横浜ＦＣ",
    "away": "北海道コンサドーレ札幌",
    "venue": "ニッパツ三ツ沢球技場",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6071,7 +6071,7 @@ window.SCHEDULE_DATA = {
    "home": "セレッソ大阪",
    "away": "ＦＣ東京",
    "venue": "YANMAR HANASAKA STADIUM",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6080,7 +6080,7 @@ window.SCHEDULE_DATA = {
    "home": "川崎フロンターレ",
    "away": "アビスパ福岡",
    "venue": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6089,7 +6089,7 @@ window.SCHEDULE_DATA = {
    "home": "ガンバ大阪",
    "away": "ファジアーノ岡山",
    "venue": "パナソニック スタジアム 吹田",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6098,7 +6098,7 @@ window.SCHEDULE_DATA = {
    "home": "マンチェスター・シティ",
    "away": "フラム",
    "venue": "エティハド・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6107,7 +6107,7 @@ window.SCHEDULE_DATA = {
    "home": "コモ",
    "away": "カリアリ",
    "venue": "ジュゼッペ・シニガリア",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6116,7 +6116,7 @@ window.SCHEDULE_DATA = {
    "home": "ラツィオ",
    "away": "レッチェ",
    "venue": "スタディオ・オリンピコ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6125,7 +6125,7 @@ window.SCHEDULE_DATA = {
    "home": "レバークーゼン",
    "away": "パーダーボルン",
    "venue": "バイアレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6134,7 +6134,7 @@ window.SCHEDULE_DATA = {
    "home": "ウニオン・ベルリン",
    "away": "ライプツィヒ",
    "venue": "アルテ・フェルスターライ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6143,7 +6143,7 @@ window.SCHEDULE_DATA = {
    "home": "エルフェアスベルク",
    "away": "フライブルク",
    "venue": "ウルスアパルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6152,7 +6152,7 @@ window.SCHEDULE_DATA = {
    "home": "ボルシアＭＧ",
    "away": "ドルトムント",
    "venue": "ボルシア・パルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6161,7 +6161,7 @@ window.SCHEDULE_DATA = {
    "home": "フランクフルト",
    "away": "ホッフェンハイム",
    "venue": "ドイチェ・バンク・パルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6170,7 +6170,7 @@ window.SCHEDULE_DATA = {
    "home": "チェルシー",
    "away": "リーズ",
    "venue": "スタンフォード・ブリッジ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6179,7 +6179,7 @@ window.SCHEDULE_DATA = {
    "home": "アストン・ヴィラ",
    "away": "サンダーランド",
    "venue": "ヴィラ・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6188,7 +6188,7 @@ window.SCHEDULE_DATA = {
    "home": "ボーンマス",
    "away": "ノッティンガム・フォレスト",
    "venue": "バイタリティ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6197,7 +6197,7 @@ window.SCHEDULE_DATA = {
    "home": "トッテナム",
    "away": "イプスウィッチ",
    "venue": "トッテナム・ホットスパー・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6206,7 +6206,7 @@ window.SCHEDULE_DATA = {
    "home": "コベントリー",
    "away": "クリスタル・パレス",
    "venue": "ＣＢＳアリーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6215,7 +6215,7 @@ window.SCHEDULE_DATA = {
    "home": "ニース",
    "away": "パリ・サンジェルマン",
    "venue": "アリアンツ・リビエラ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6224,7 +6224,7 @@ window.SCHEDULE_DATA = {
    "home": "パルマ",
    "away": "ローマ",
    "venue": "エンニオ・タルディーニ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6233,7 +6233,7 @@ window.SCHEDULE_DATA = {
    "home": "シャルケ",
    "away": "シュトゥットガルト",
    "venue": "フェルティンス・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6242,7 +6242,7 @@ window.SCHEDULE_DATA = {
    "home": "ニューカッスル",
    "away": "アーセナル",
    "venue": "セント・ジェームズ・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6251,7 +6251,7 @@ window.SCHEDULE_DATA = {
    "home": "モナコ",
    "away": "オセール",
    "venue": "スタッド・ルイ２世",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6260,7 +6260,7 @@ window.SCHEDULE_DATA = {
    "home": "ランス",
    "away": "トゥールーズ",
    "venue": "スタッド・ボラール＝ドレリス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6269,7 +6269,7 @@ window.SCHEDULE_DATA = {
    "home": "リール",
    "away": "リヨン",
    "venue": "スタッド・ピエール・モーロワ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6278,7 +6278,7 @@ window.SCHEDULE_DATA = {
    "home": "ストラスブール",
    "away": "ブレスト",
    "venue": "スタッド・ド・ラ・メノー",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6287,7 +6287,7 @@ window.SCHEDULE_DATA = {
    "home": "ナポリ",
    "away": "トリノ",
    "venue": "スタディオ・マラドーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6296,7 +6296,7 @@ window.SCHEDULE_DATA = {
    "home": "ユヴェントス",
    "away": "ヴェネツィア",
    "venue": "アリアンツ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6305,7 +6305,7 @@ window.SCHEDULE_DATA = {
    "home": "パリＦＣ",
    "away": "アンジェ",
    "venue": "スタッド・ジャン・ブアン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -6314,7 +6314,7 @@ window.SCHEDULE_DATA = {
    "home": "アスレティック・ビルバオ",
    "away": "エスパニョール",
    "venue": "サン・マメス",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6323,7 +6323,7 @@ window.SCHEDULE_DATA = {
    "utc": "2026-11-22T14:00:00Z",
    "home": "バルセロナ",
    "away": "ビジャレアル",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6333,7 +6333,7 @@ window.SCHEDULE_DATA = {
    "home": "ラシン・サンタンデール",
    "away": "レアル・ソシエダ",
    "venue": "エル・サルディネロ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6343,7 +6343,7 @@ window.SCHEDULE_DATA = {
    "home": "ラージョ・バジェカーノ",
    "away": "バレンシア",
    "venue": "バジェカス",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6353,7 +6353,7 @@ window.SCHEDULE_DATA = {
    "home": "オサスナ",
    "away": "マラガ",
    "venue": "エル・サダル",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6363,7 +6363,7 @@ window.SCHEDULE_DATA = {
    "home": "ヘタフェ",
    "away": "アトレティコ・マドリード",
    "venue": "コリセウム",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6373,7 +6373,7 @@ window.SCHEDULE_DATA = {
    "home": "レアル・マドリード",
    "away": "セルタ",
    "venue": "サンティアゴ・ベルナベウ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6383,7 +6383,7 @@ window.SCHEDULE_DATA = {
    "home": "アラベス",
    "away": "デポルティボ",
    "venue": "メンディソローサ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6393,7 +6393,7 @@ window.SCHEDULE_DATA = {
    "home": "セビージャ",
    "away": "ベティス",
    "venue": "ラモン・サンチェス・ピスフアン",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6403,7 +6403,7 @@ window.SCHEDULE_DATA = {
    "home": "レバンテ",
    "away": "エルチェ",
    "venue": "シウタット・デ・バレンシア",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6413,7 +6413,7 @@ window.SCHEDULE_DATA = {
    "home": "ハル・シティ",
    "away": "ブライトン",
    "venue": "ＭＫＭスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6422,7 +6422,7 @@ window.SCHEDULE_DATA = {
    "home": "サッスオーロ",
    "away": "ジェノア",
    "venue": "マペイ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6431,7 +6431,7 @@ window.SCHEDULE_DATA = {
    "home": "ボローニャ",
    "away": "ウディネーゼ",
    "venue": "レナート・ダッラーラ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6440,7 +6440,7 @@ window.SCHEDULE_DATA = {
    "home": "アウクスブルク",
    "away": "マインツ",
    "venue": "ＷＷＫアレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6449,7 +6449,7 @@ window.SCHEDULE_DATA = {
    "home": "ロリアン",
    "away": "レンヌ",
    "venue": "スタッド・デュ・ムストワール",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6458,7 +6458,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴェルダー・ブレーメン",
    "away": "ハンブルガーＳＶ",
    "venue": "ヴェーザーシュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6467,7 +6467,7 @@ window.SCHEDULE_DATA = {
    "home": "リヴァプール",
    "away": "マンチェスター・ユナイテッド",
    "venue": "アンフィールド",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6476,7 +6476,7 @@ window.SCHEDULE_DATA = {
    "home": "ミラン",
    "away": "フロジノーネ",
    "venue": "サン・シーロ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6485,7 +6485,7 @@ window.SCHEDULE_DATA = {
    "home": "マルセイユ",
    "away": "ル・マン",
    "venue": "スタッド・ヴェロドローム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6494,7 +6494,7 @@ window.SCHEDULE_DATA = {
    "home": "アタランタ",
    "away": "インテル",
    "venue": "ジェイビス・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6503,7 +6503,7 @@ window.SCHEDULE_DATA = {
    "home": "モンツァ",
    "away": "フィオレンティーナ",
    "venue": "ウ・パワー・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6512,7 +6512,7 @@ window.SCHEDULE_DATA = {
    "home": "ブレントフォード",
    "away": "エヴァートン",
    "venue": "Gtechコミュニティ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6521,7 +6521,7 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ東京",
    "away": "サンフレッチェ広島",
    "venue": "味の素スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6530,7 +6530,7 @@ window.SCHEDULE_DATA = {
    "home": "水戸ホーリーホック",
    "away": "東京ヴェルディ",
    "venue": "水戸信用金庫スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6539,7 +6539,7 @@ window.SCHEDULE_DATA = {
    "home": "Ｖ・ファーレン長崎",
    "away": "川崎フロンターレ",
    "venue": "PEACE STADIUM Connected by SoftBank",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6548,7 +6548,7 @@ window.SCHEDULE_DATA = {
    "home": "アビスパ福岡",
    "away": "横浜Ｆ・マリノス",
    "venue": "ベスト電器スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6557,7 +6557,7 @@ window.SCHEDULE_DATA = {
    "home": "ジェフユナイテッド千葉",
    "away": "名古屋グランパス",
    "venue": "フクダ電子アリーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6566,7 +6566,7 @@ window.SCHEDULE_DATA = {
    "home": "ファジアーノ岡山",
    "away": "清水エスパルス",
    "venue": "ＪＦＥ晴れの国スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J2",
@@ -6575,7 +6575,7 @@ window.SCHEDULE_DATA = {
    "home": "北海道コンサドーレ札幌",
    "away": "藤枝ＭＹＦＣ",
    "venue": "大和ハウス プレミストドーム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6584,7 +6584,7 @@ window.SCHEDULE_DATA = {
    "home": "浦和レッズ",
    "away": "セレッソ大阪",
    "venue": "埼玉スタジアム２００２",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6593,7 +6593,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴェルダー・ブレーメン",
    "away": "ボルシアＭＧ",
    "venue": "ヴェーザーシュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6602,7 +6602,7 @@ window.SCHEDULE_DATA = {
    "home": "ブレスト",
    "away": "パリＦＣ",
    "venue": "スタッド・フランシス・ル・ブレ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6611,7 +6611,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴェネツィア",
    "away": "ボローニャ",
    "venue": "ピエルルイジ・ペンツォ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6620,7 +6620,7 @@ window.SCHEDULE_DATA = {
    "home": "ノッティンガム・フォレスト",
    "away": "チェルシー",
    "venue": "シティ・グラウンド",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6629,7 +6629,7 @@ window.SCHEDULE_DATA = {
    "home": "清水エスパルス",
    "away": "浦和レッズ",
    "venue": "ＩＡＩスタジアム日本平",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6638,7 +6638,7 @@ window.SCHEDULE_DATA = {
    "home": "京都サンガF.C.",
    "away": "セレッソ大阪",
    "venue": "サンガスタジアム by ＫＹＯＣＥＲＡ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6647,7 +6647,7 @@ window.SCHEDULE_DATA = {
    "home": "鹿島アントラーズ",
    "away": "ファジアーノ岡山",
    "venue": "メルカリスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6656,7 +6656,7 @@ window.SCHEDULE_DATA = {
    "home": "ヴィッセル神戸",
    "away": "ジェフユナイテッド千葉",
    "venue": "ノエビアスタジアム神戸",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6665,7 +6665,7 @@ window.SCHEDULE_DATA = {
    "home": "柏レイソル",
    "away": "サンフレッチェ広島",
    "venue": "三協フロンテア柏スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6674,7 +6674,7 @@ window.SCHEDULE_DATA = {
    "home": "フロジノーネ",
    "away": "パルマ",
    "venue": "ベニート・スティルペ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6683,7 +6683,7 @@ window.SCHEDULE_DATA = {
    "home": "ケルン",
    "away": "エルフェアスベルク",
    "venue": "ラインエネルギーシュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6692,7 +6692,7 @@ window.SCHEDULE_DATA = {
    "home": "マインツ",
    "away": "ウニオン・ベルリン",
    "venue": "メーヴァ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6701,7 +6701,7 @@ window.SCHEDULE_DATA = {
    "home": "パーダーボルン",
    "away": "シャルケ",
    "venue": "ホーム・デルーフ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6710,7 +6710,7 @@ window.SCHEDULE_DATA = {
    "home": "ハンブルガーＳＶ",
    "away": "バイエルン",
    "venue": "フォルクスパルクシュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6719,7 +6719,7 @@ window.SCHEDULE_DATA = {
    "home": "リーズ",
    "away": "コベントリー",
    "venue": "エランド・ロード",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6728,7 +6728,7 @@ window.SCHEDULE_DATA = {
    "home": "マンチェスター・ユナイテッド",
    "away": "ブレントフォード",
    "venue": "オールド・トラッフォード",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6737,7 +6737,7 @@ window.SCHEDULE_DATA = {
    "home": "アンジェ",
    "away": "ランス",
    "venue": "スタッド・レイモン・コパ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6746,7 +6746,7 @@ window.SCHEDULE_DATA = {
    "home": "トリノ",
    "away": "ラツィオ",
    "venue": "スタディオ・オリンピコ・グランデ・トリノ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -6755,7 +6755,7 @@ window.SCHEDULE_DATA = {
    "home": "シュトゥットガルト",
    "away": "フランクフルト",
    "venue": "ＭＨＰアレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6764,7 +6764,7 @@ window.SCHEDULE_DATA = {
    "home": "イプスウィッチ",
    "away": "アストン・ヴィラ",
    "venue": "ポートマン・ロード",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6773,7 +6773,7 @@ window.SCHEDULE_DATA = {
    "home": "ル・マン",
    "away": "リール",
    "venue": "ＭＭＡレナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6782,7 +6782,7 @@ window.SCHEDULE_DATA = {
    "home": "ニース",
    "away": "トロワ",
    "venue": "アリアンツ・リビエラ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6791,7 +6791,7 @@ window.SCHEDULE_DATA = {
    "home": "ル・アーヴル",
    "away": "ストラスブール",
    "venue": "スタッド・オセアン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6800,7 +6800,7 @@ window.SCHEDULE_DATA = {
    "home": "パリ・サンジェルマン",
    "away": "ロリアン",
    "venue": "パルク・デ・プランス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6809,7 +6809,7 @@ window.SCHEDULE_DATA = {
    "home": "インテル",
    "away": "ジェノア",
    "venue": "サン・シーロ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6818,7 +6818,7 @@ window.SCHEDULE_DATA = {
    "home": "横浜Ｆ・マリノス",
    "away": "ＦＣ東京",
    "venue": "日産スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6827,7 +6827,7 @@ window.SCHEDULE_DATA = {
    "home": "水戸ホーリーホック",
    "away": "Ｖ・ファーレン長崎",
    "venue": "水戸信用金庫スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6836,7 +6836,7 @@ window.SCHEDULE_DATA = {
    "home": "川崎フロンターレ",
    "away": "ガンバ大阪",
    "venue": "Ｕｖａｎｃｅとどろきスタジアム　ｂｙ　Ｆｕｊｉｔｓｕ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6845,7 +6845,7 @@ window.SCHEDULE_DATA = {
    "home": "名古屋グランパス",
    "away": "アビスパ福岡",
    "venue": "豊田スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J2",
@@ -6854,7 +6854,7 @@ window.SCHEDULE_DATA = {
    "home": "いわきＦＣ",
    "away": "北海道コンサドーレ札幌",
    "venue": "ハワイアンズスタジアムいわき",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -6863,7 +6863,7 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ町田ゼルビア",
    "away": "東京ヴェルディ",
    "venue": "町田ＧＩＯＮスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6872,7 +6872,7 @@ window.SCHEDULE_DATA = {
    "home": "ウディネーゼ",
    "away": "フィオレンティーナ",
    "venue": "ブルーエナジー・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -6881,7 +6881,7 @@ window.SCHEDULE_DATA = {
    "home": "エヴァートン",
    "away": "リヴァプール",
    "venue": "ヒル・ディキンソン・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -6890,7 +6890,7 @@ window.SCHEDULE_DATA = {
    "home": "オセール",
    "away": "マルセイユ",
    "venue": "スタッド・アベ・デシャン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -6899,7 +6899,7 @@ window.SCHEDULE_DATA = {
    "home": "セルタ",
    "away": "ビジャレアル",
    "venue": "バライードス",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6909,7 +6909,7 @@ window.SCHEDULE_DATA = {
    "home": "エルチェ",
    "away": "アトレティコ・マドリード",
    "venue": "マルティネス・バレロ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6918,7 +6918,7 @@ window.SCHEDULE_DATA = {
    "utc": "2026-11-29T14:00:00Z",
    "home": "ベティス",
    "away": "ラージョ・バジェカーノ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6928,7 +6928,7 @@ window.SCHEDULE_DATA = {
    "home": "バレンシア",
    "away": "オサスナ",
    "venue": "メスタージャ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6938,7 +6938,7 @@ window.SCHEDULE_DATA = {
    "home": "レアル・マドリード",
    "away": "アラベス",
    "venue": "サンティアゴ・ベルナベウ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6948,7 +6948,7 @@ window.SCHEDULE_DATA = {
    "home": "エスパニョール",
    "away": "ヘタフェ",
    "venue": "ＲＣＤＥスタジアム",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6958,7 +6958,7 @@ window.SCHEDULE_DATA = {
    "home": "レアル・ソシエダ",
    "away": "セビージャ",
    "venue": "レアレ・アレーナ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6968,7 +6968,7 @@ window.SCHEDULE_DATA = {
    "home": "レバンテ",
    "away": "ラシン・サンタンデール",
    "venue": "シウタット・デ・バレンシア",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6978,7 +6978,7 @@ window.SCHEDULE_DATA = {
    "home": "デポルティボ",
    "away": "バルセロナ",
    "venue": "リアソール",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6988,7 +6988,7 @@ window.SCHEDULE_DATA = {
    "home": "マラガ",
    "away": "アスレティック・ビルバオ",
    "venue": "ラ・ロサレダ",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "tbd": true
   },
   {
@@ -6998,7 +6998,7 @@ window.SCHEDULE_DATA = {
    "home": "サッスオーロ",
    "away": "ナポリ",
    "venue": "マペイ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7007,7 +7007,7 @@ window.SCHEDULE_DATA = {
    "home": "フラム",
    "away": "ボーンマス",
    "venue": "クレイヴン・コテージ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7016,7 +7016,7 @@ window.SCHEDULE_DATA = {
    "home": "ブライトン",
    "away": "ニューカッスル",
    "venue": "アメックス・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7025,7 +7025,7 @@ window.SCHEDULE_DATA = {
    "home": "サンダーランド",
    "away": "トッテナム",
    "venue": "スタジアム・オブ・ライト",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7034,7 +7034,7 @@ window.SCHEDULE_DATA = {
    "home": "クリスタル・パレス",
    "away": "ハル・シティ",
    "venue": "セルハースト・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -7043,7 +7043,7 @@ window.SCHEDULE_DATA = {
    "home": "フライブルク",
    "away": "ライプツィヒ",
    "venue": "ヨーロッパ・パルク・シュタディオン",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -7052,7 +7052,7 @@ window.SCHEDULE_DATA = {
    "home": "トゥールーズ",
    "away": "レンヌ",
    "venue": "スタジアム・ド・トゥールーズ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -7061,7 +7061,7 @@ window.SCHEDULE_DATA = {
    "home": "ホッフェンハイム",
    "away": "アウクスブルク",
    "venue": "プレゼロ・アレーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7070,7 +7070,7 @@ window.SCHEDULE_DATA = {
    "home": "アーセナル",
    "away": "マンチェスター・シティ",
    "venue": "エミレーツ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -7079,7 +7079,7 @@ window.SCHEDULE_DATA = {
    "home": "ローマ",
    "away": "モンツァ",
    "venue": "スタディオ・オリンピコ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -7088,7 +7088,7 @@ window.SCHEDULE_DATA = {
    "home": "ドルトムント",
    "away": "レバークーゼン",
    "venue": "ジグナル・イドゥナ・パルク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -7097,7 +7097,7 @@ window.SCHEDULE_DATA = {
    "home": "リヨン",
    "away": "モナコ",
    "venue": "グルパマ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -7106,7 +7106,7 @@ window.SCHEDULE_DATA = {
    "home": "コモ",
    "away": "ユヴェントス",
    "venue": "ジュゼッペ・シニガリア",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -7115,7 +7115,7 @@ window.SCHEDULE_DATA = {
    "home": "レッチェ",
    "away": "アタランタ",
    "venue": "ヴィア・デル・マーレ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -7124,7 +7124,7 @@ window.SCHEDULE_DATA = {
    "home": "カリアリ",
    "away": "ミラン",
    "venue": "ウニポル・ドムス",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7133,7 +7133,16 @@ window.SCHEDULE_DATA = {
    "home": "コベントリー",
    "away": "イプスウィッチ",
    "venue": "ＣＢＳアリーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
+  },
+  {
+   "league": "PD",
+   "matchday": 23,
+   "utc": "2026-12-02T18:00:00Z",
+   "home": "レアル・ソシエダ",
+   "away": "レアル・マドリード",
+   "venue": "レアレ・アレーナ",
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7142,7 +7151,7 @@ window.SCHEDULE_DATA = {
    "home": "リヴァプール",
    "away": "サンダーランド",
    "venue": "アンフィールド",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7151,7 +7160,7 @@ window.SCHEDULE_DATA = {
    "home": "ハル・シティ",
    "away": "ノッティンガム・フォレスト",
    "venue": "ＭＫＭスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7160,7 +7169,7 @@ window.SCHEDULE_DATA = {
    "home": "チェルシー",
    "away": "クリスタル・パレス",
    "venue": "スタンフォード・ブリッジ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7169,7 +7178,7 @@ window.SCHEDULE_DATA = {
    "home": "マンチェスター・シティ",
    "away": "リーズ",
    "venue": "エティハド・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7178,7 +7187,7 @@ window.SCHEDULE_DATA = {
    "home": "アストン・ヴィラ",
    "away": "エヴァートン",
    "venue": "ヴィラ・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7187,7 +7196,7 @@ window.SCHEDULE_DATA = {
    "home": "ブレントフォード",
    "away": "アーセナル",
    "venue": "Gtechコミュニティ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7196,7 +7205,7 @@ window.SCHEDULE_DATA = {
    "home": "ニューカッスル",
    "away": "マンチェスター・ユナイテッド",
    "venue": "セント・ジェームズ・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7205,7 +7214,15 @@ window.SCHEDULE_DATA = {
    "home": "ボーンマス",
    "away": "ブライトン",
    "venue": "バイタリティ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
+  },
+  {
+   "league": "PD",
+   "matchday": 23,
+   "utc": "2026-12-02T20:30:00Z",
+   "home": "バルセロナ",
+   "away": "アトレティコ・マドリード",
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7214,7 +7231,7 @@ window.SCHEDULE_DATA = {
    "home": "トッテナム",
    "away": "フラム",
    "venue": "トッテナム・ホットスパー・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -7223,7 +7240,25 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ東京",
    "away": "川崎フロンターレ",
    "venue": "ＭＵＦＧスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 12,
+   "utc": "2026-12-04T19:30:00Z",
+   "home": "バイエルン",
+   "away": "パーダーボルン",
+   "venue": "アリアンツ・アレーナ",
+   "status": "FINISHED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 13,
+   "utc": "2026-12-04T19:45:00Z",
+   "home": "トゥールーズ",
+   "away": "パリ・サンジェルマン",
+   "venue": "スタジアム・ド・トゥールーズ",
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -7232,7 +7267,16 @@ window.SCHEDULE_DATA = {
    "home": "ボローニャ",
    "away": "ローマ",
    "venue": "レナート・ダッラーラ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
+  },
+  {
+   "league": "PD",
+   "matchday": 15,
+   "utc": "2026-12-04T20:00:00Z",
+   "home": "アラベス",
+   "away": "エスパニョール",
+   "venue": "メンディソローサ",
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -7241,7 +7285,7 @@ window.SCHEDULE_DATA = {
    "home": "ジェフユナイテッド千葉",
    "away": "鹿島アントラーズ",
    "venue": "フクダ電子アリーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -7250,7 +7294,7 @@ window.SCHEDULE_DATA = {
    "home": "浦和レッズ",
    "away": "名古屋グランパス",
    "venue": "埼玉スタジアム２００２",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -7259,7 +7303,7 @@ window.SCHEDULE_DATA = {
    "home": "東京ヴェルディ",
    "away": "京都サンガF.C.",
    "venue": "味の素スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J2",
@@ -7268,7 +7312,7 @@ window.SCHEDULE_DATA = {
    "home": "北海道コンサドーレ札幌",
    "away": "アルビレックス新潟",
    "venue": "大和ハウス プレミストドーム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -7277,7 +7321,7 @@ window.SCHEDULE_DATA = {
    "home": "セレッソ大阪",
    "away": "水戸ホーリーホック",
    "venue": "YANMAR HANASAKA STADIUM",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -7286,7 +7330,7 @@ window.SCHEDULE_DATA = {
    "home": "Ｖ・ファーレン長崎",
    "away": "清水エスパルス",
    "venue": "PEACE STADIUM Connected by SoftBank",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -7298,184 +7342,13 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
-   "league": "BL1",
-   "matchday": 12,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "ウニオン・ベルリン",
-   "away": "ハンブルガーＳＶ",
-   "venue": "アルテ・フェルスターライ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 12,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "シャルケ",
-   "away": "ドルトムント",
-   "venue": "フェルティンス・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 12,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "レバークーゼン",
-   "away": "ボルシアＭＧ",
-   "venue": "バイアレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 12,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "フランクフルト",
-   "away": "ヴェルダー・ブレーメン",
-   "venue": "ドイチェ・バンク・パルク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 12,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "ライプツィヒ",
-   "away": "マインツ",
-   "venue": "レッドブル・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 12,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "エルフェアスベルク",
-   "away": "シュトゥットガルト",
-   "venue": "ウルスアパルク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 12,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "フライブルク",
-   "away": "ホッフェンハイム",
-   "venue": "ヨーロッパ・パルク・シュタディオン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 12,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "バイエルン",
-   "away": "パーダーボルン",
-   "venue": "アリアンツ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 12,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "アウクスブルク",
-   "away": "ケルン",
-   "venue": "ＷＷＫアレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 13,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "トロワ",
-   "away": "リヨン",
-   "venue": "スタッド・ド・ローブ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 13,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "モナコ",
-   "away": "アンジェ",
-   "venue": "スタッド・ルイ２世",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 13,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "ランス",
-   "away": "ル・アーヴル",
-   "venue": "スタッド・ボラール＝ドレリス",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 13,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "リール",
-   "away": "オセール",
-   "venue": "スタッド・ピエール・モーロワ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 13,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "マルセイユ",
-   "away": "ニース",
-   "venue": "スタッド・ヴェロドローム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 13,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "レンヌ",
-   "away": "ブレスト",
-   "venue": "ロアゾン・パルク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 13,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "トゥールーズ",
-   "away": "パリ・サンジェルマン",
-   "venue": "スタジアム・ド・トゥールーズ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 13,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "ストラスブール",
-   "away": "ロリアン",
-   "venue": "スタッド・ド・ラ・メノー",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 13,
-   "utc": "2026-12-05T14:00:00Z",
-   "home": "パリＦＣ",
-   "away": "ル・マン",
-   "venue": "スタッド・ジャン・ブアン",
-   "status": "SCHEDULED",
-   "tbd": true
+   "league": "PD",
+   "matchday": 15,
+   "utc": "2026-12-05T13:00:00Z",
+   "home": "ラシン・サンタンデール",
+   "away": "デポルティボ",
+   "venue": "エル・サルディネロ",
+   "status": "SCHEDULED"
   },
   {
    "league": "SA",
@@ -7484,6 +7357,51 @@ window.SCHEDULE_DATA = {
    "home": "モンツァ",
    "away": "コモ",
    "venue": "ウ・パワー・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 12,
+   "utc": "2026-12-05T14:30:00Z",
+   "home": "ウニオン・ベルリン",
+   "away": "ハンブルガーＳＶ",
+   "venue": "アルテ・フェルスターライ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 12,
+   "utc": "2026-12-05T14:30:00Z",
+   "home": "レバークーゼン",
+   "away": "ボルシアＭＧ",
+   "venue": "バイアレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 12,
+   "utc": "2026-12-05T14:30:00Z",
+   "home": "ライプツィヒ",
+   "away": "マインツ",
+   "venue": "レッドブル・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 12,
+   "utc": "2026-12-05T14:30:00Z",
+   "home": "フライブルク",
+   "away": "ホッフェンハイム",
+   "venue": "ヨーロッパ・パルク・シュタディオン",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 12,
+   "utc": "2026-12-05T14:30:00Z",
+   "home": "アウクスブルク",
+   "away": "ケルン",
+   "venue": "ＷＷＫアレーナ",
    "status": "SCHEDULED"
   },
   {
@@ -7520,6 +7438,24 @@ window.SCHEDULE_DATA = {
    "home": "アストン・ヴィラ",
    "away": "クリスタル・パレス",
    "venue": "ヴィラ・パーク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 15,
+   "utc": "2026-12-05T15:15:00Z",
+   "home": "ラージョ・バジェカーノ",
+   "away": "レバンテ",
+   "venue": "バジェカス",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 13,
+   "utc": "2026-12-05T16:15:00Z",
+   "home": "リール",
+   "away": "オセール",
+   "venue": "スタッド・ピエール・モーロワ",
    "status": "SCHEDULED"
   },
   {
@@ -7532,6 +7468,24 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "BL1",
+   "matchday": 12,
+   "utc": "2026-12-05T17:30:00Z",
+   "home": "フランクフルト",
+   "away": "ヴェルダー・ブレーメン",
+   "venue": "ドイチェ・バンク・パルク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 15,
+   "utc": "2026-12-05T17:30:00Z",
+   "home": "ビジャレアル",
+   "away": "レアル・ソシエダ",
+   "venue": "エスタディオ・デ・ラ・セラミカ",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "PL",
    "matchday": 14,
    "utc": "2026-12-05T17:30:00Z",
@@ -7541,12 +7495,56 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "FL1",
+   "matchday": 13,
+   "utc": "2026-12-05T19:45:00Z",
+   "home": "モナコ",
+   "away": "アンジェ",
+   "venue": "スタッド・ルイ２世",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 13,
+   "utc": "2026-12-05T19:45:00Z",
+   "home": "ランス",
+   "away": "ル・アーヴル",
+   "venue": "スタッド・ボラール＝ドレリス",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 13,
+   "utc": "2026-12-05T19:45:00Z",
+   "home": "ストラスブール",
+   "away": "ロリアン",
+   "venue": "スタッド・ド・ラ・メノー",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 13,
+   "utc": "2026-12-05T19:45:00Z",
+   "home": "パリＦＣ",
+   "away": "ル・マン",
+   "venue": "スタッド・ジャン・ブアン",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "SA",
    "matchday": 14,
    "utc": "2026-12-05T19:45:00Z",
    "home": "ナポリ",
    "away": "レッチェ",
    "venue": "スタディオ・マラドーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 15,
+   "utc": "2026-12-05T20:00:00Z",
+   "home": "バルセロナ",
+   "away": "セルタ",
    "status": "SCHEDULED"
   },
   {
@@ -7606,101 +7604,20 @@ window.SCHEDULE_DATA = {
   {
    "league": "PD",
    "matchday": 15,
-   "utc": "2026-12-06T14:00:00Z",
+   "utc": "2026-12-06T13:00:00Z",
    "home": "オサスナ",
    "away": "エルチェ",
    "venue": "エル・サダル",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
-   "league": "PD",
-   "matchday": 15,
+   "league": "FL1",
+   "matchday": 13,
    "utc": "2026-12-06T14:00:00Z",
-   "home": "セビージャ",
-   "away": "マラガ",
-   "venue": "ラモン・サンチェス・ピスフアン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 15,
-   "utc": "2026-12-06T14:00:00Z",
-   "home": "アラベス",
-   "away": "エスパニョール",
-   "venue": "メンディソローサ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 15,
-   "utc": "2026-12-06T14:00:00Z",
-   "home": "アトレティコ・マドリード",
-   "away": "ベティス",
-   "venue": "メトロポリターノ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 15,
-   "utc": "2026-12-06T14:00:00Z",
-   "home": "ラシン・サンタンデール",
-   "away": "デポルティボ",
-   "venue": "エル・サルディネロ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 15,
-   "utc": "2026-12-06T14:00:00Z",
-   "home": "バルセロナ",
-   "away": "セルタ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 15,
-   "utc": "2026-12-06T14:00:00Z",
-   "home": "ヘタフェ",
-   "away": "バレンシア",
-   "venue": "コリセウム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 15,
-   "utc": "2026-12-06T14:00:00Z",
-   "home": "アスレティック・ビルバオ",
-   "away": "レアル・マドリード",
-   "venue": "サン・マメス",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 15,
-   "utc": "2026-12-06T14:00:00Z",
-   "home": "ビジャレアル",
-   "away": "レアル・ソシエダ",
-   "venue": "エスタディオ・デ・ラ・セラミカ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 15,
-   "utc": "2026-12-06T14:00:00Z",
-   "home": "ラージョ・バジェカーノ",
-   "away": "レバンテ",
-   "venue": "バジェカス",
-   "status": "SCHEDULED",
-   "tbd": true
+   "home": "トロワ",
+   "away": "リヨン",
+   "venue": "スタッド・ド・ローブ",
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -7730,6 +7647,42 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "BL1",
+   "matchday": 12,
+   "utc": "2026-12-06T14:30:00Z",
+   "home": "シャルケ",
+   "away": "ドルトムント",
+   "venue": "フェルティンス・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 15,
+   "utc": "2026-12-06T15:15:00Z",
+   "home": "アスレティック・ビルバオ",
+   "away": "レアル・マドリード",
+   "venue": "サン・マメス",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 13,
+   "utc": "2026-12-06T16:15:00Z",
+   "home": "レンヌ",
+   "away": "ブレスト",
+   "venue": "ロアゾン・パルク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 12,
+   "utc": "2026-12-06T16:30:00Z",
+   "home": "エルフェアスベルク",
+   "away": "シュトゥットガルト",
+   "venue": "ウルスアパルク",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "PL",
    "matchday": 14,
    "utc": "2026-12-06T16:30:00Z",
@@ -7748,12 +7701,39 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "PD",
+   "matchday": 15,
+   "utc": "2026-12-06T17:30:00Z",
+   "home": "ヘタフェ",
+   "away": "バレンシア",
+   "venue": "コリセウム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 13,
+   "utc": "2026-12-06T19:45:00Z",
+   "home": "マルセイユ",
+   "away": "ニース",
+   "venue": "スタッド・ヴェロドローム",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "SA",
    "matchday": 14,
    "utc": "2026-12-06T19:45:00Z",
    "home": "ミラン",
    "away": "パルマ",
    "venue": "サン・シーロ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 15,
+   "utc": "2026-12-06T20:00:00Z",
+   "home": "アトレティコ・マドリード",
+   "away": "ベティス",
+   "venue": "メトロポリターノ",
    "status": "SCHEDULED"
   },
   {
@@ -7775,12 +7755,48 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "PD",
+   "matchday": 15,
+   "utc": "2026-12-07T20:00:00Z",
+   "home": "セビージャ",
+   "away": "マラガ",
+   "venue": "ラモン・サンチェス・ピスフアン",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 13,
+   "utc": "2026-12-11T19:30:00Z",
+   "home": "ハンブルガーＳＶ",
+   "away": "シャルケ",
+   "venue": "フォルクスパルクシュタディオン",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 14,
+   "utc": "2026-12-11T19:45:00Z",
+   "home": "オセール",
+   "away": "トゥールーズ",
+   "venue": "スタッド・アベ・デシャン",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "SA",
    "matchday": 15,
    "utc": "2026-12-11T19:45:00Z",
    "home": "ウディネーゼ",
    "away": "フロジノーネ",
    "venue": "ブルーエナジー・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 16,
+   "utc": "2026-12-11T20:00:00Z",
+   "home": "エルチェ",
+   "away": "セビージャ",
+   "venue": "マルティネス・バレロ",
    "status": "SCHEDULED"
   },
   {
@@ -7820,174 +7836,13 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
-   "league": "BL1",
-   "matchday": 13,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "パーダーボルン",
-   "away": "エルフェアスベルク",
-   "venue": "ホーム・デルーフ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 13,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "ヴェルダー・ブレーメン",
-   "away": "レバークーゼン",
-   "venue": "ヴェーザーシュタディオン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 13,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "シュトゥットガルト",
-   "away": "ウニオン・ベルリン",
-   "venue": "ＭＨＰアレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 13,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "ドルトムント",
-   "away": "アウクスブルク",
-   "venue": "ジグナル・イドゥナ・パルク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 13,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "ハンブルガーＳＶ",
-   "away": "シャルケ",
-   "venue": "フォルクスパルクシュタディオン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 13,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "マインツ",
-   "away": "フライブルク",
-   "venue": "メーヴァ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 13,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "ケルン",
-   "away": "ライプツィヒ",
-   "venue": "ラインエネルギーシュタディオン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 13,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "ホッフェンハイム",
-   "away": "バイエルン",
-   "venue": "プレゼロ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 13,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "ボルシアＭＧ",
-   "away": "フランクフルト",
-   "venue": "ボルシア・パルク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 14,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "ニース",
-   "away": "ランス",
-   "venue": "アリアンツ・リビエラ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 14,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "パリ・サンジェルマン",
-   "away": "パリＦＣ",
-   "venue": "パルク・デ・プランス",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 14,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "アンジェ",
-   "away": "ストラスブール",
-   "venue": "スタッド・レイモン・コパ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 14,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "ブレスト",
-   "away": "トロワ",
-   "venue": "スタッド・フランシス・ル・ブレ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 14,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "ル・アーヴル",
-   "away": "ル・マン",
-   "venue": "スタッド・オセアン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 14,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "レンヌ",
-   "away": "モナコ",
-   "venue": "ロアゾン・パルク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 14,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "ロリアン",
-   "away": "リール",
-   "venue": "スタッド・デュ・ムストワール",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 14,
-   "utc": "2026-12-12T14:00:00Z",
-   "home": "オセール",
-   "away": "トゥールーズ",
-   "venue": "スタッド・アベ・デシャン",
-   "status": "SCHEDULED",
-   "tbd": true
+   "league": "PD",
+   "matchday": 16,
+   "utc": "2026-12-12T13:00:00Z",
+   "home": "レバンテ",
+   "away": "アラベス",
+   "venue": "シウタット・デ・バレンシア",
+   "status": "SCHEDULED"
   },
   {
    "league": "SA",
@@ -7996,6 +7851,42 @@ window.SCHEDULE_DATA = {
    "home": "カリアリ",
    "away": "ヴェネツィア",
    "venue": "ウニポル・ドムス",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 13,
+   "utc": "2026-12-12T14:30:00Z",
+   "home": "パーダーボルン",
+   "away": "エルフェアスベルク",
+   "venue": "ホーム・デルーフ・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 13,
+   "utc": "2026-12-12T14:30:00Z",
+   "home": "シュトゥットガルト",
+   "away": "ウニオン・ベルリン",
+   "venue": "ＭＨＰアレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 13,
+   "utc": "2026-12-12T14:30:00Z",
+   "home": "ドルトムント",
+   "away": "アウクスブルク",
+   "venue": "ジグナル・イドゥナ・パルク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 13,
+   "utc": "2026-12-12T14:30:00Z",
+   "home": "ケルン",
+   "away": "ライプツィヒ",
+   "venue": "ラインエネルギーシュタディオン",
    "status": "SCHEDULED"
   },
   {
@@ -8026,12 +7917,48 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "PD",
+   "matchday": 16,
+   "utc": "2026-12-12T15:15:00Z",
+   "home": "ビジャレアル",
+   "away": "ラージョ・バジェカーノ",
+   "venue": "エスタディオ・デ・ラ・セラミカ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 14,
+   "utc": "2026-12-12T16:15:00Z",
+   "home": "パリ・サンジェルマン",
+   "away": "パリＦＣ",
+   "venue": "パルク・デ・プランス",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "SA",
    "matchday": 15,
    "utc": "2026-12-12T17:00:00Z",
    "home": "レッチェ",
    "away": "サッスオーロ",
    "venue": "ヴィア・デル・マーレ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 13,
+   "utc": "2026-12-12T17:30:00Z",
+   "home": "ボルシアＭＧ",
+   "away": "フランクフルト",
+   "venue": "ボルシア・パルク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 16,
+   "utc": "2026-12-12T17:30:00Z",
+   "home": "マラガ",
+   "away": "バルセロナ",
+   "venue": "ラ・ロサレダ",
    "status": "SCHEDULED"
   },
   {
@@ -8044,12 +7971,56 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "FL1",
+   "matchday": 14,
+   "utc": "2026-12-12T19:45:00Z",
+   "home": "ニース",
+   "away": "ランス",
+   "venue": "アリアンツ・リビエラ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 14,
+   "utc": "2026-12-12T19:45:00Z",
+   "home": "アンジェ",
+   "away": "ストラスブール",
+   "venue": "スタッド・レイモン・コパ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 14,
+   "utc": "2026-12-12T19:45:00Z",
+   "home": "ブレスト",
+   "away": "トロワ",
+   "venue": "スタッド・フランシス・ル・ブレ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 14,
+   "utc": "2026-12-12T19:45:00Z",
+   "home": "ル・アーヴル",
+   "away": "ル・マン",
+   "venue": "スタッド・オセアン",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "SA",
    "matchday": 15,
    "utc": "2026-12-12T19:45:00Z",
    "home": "コモ",
    "away": "ボローニャ",
    "venue": "ジュゼッペ・シニガリア",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 16,
+   "utc": "2026-12-12T20:00:00Z",
+   "home": "ベティス",
+   "away": "ラシン・サンタンデール",
    "status": "SCHEDULED"
   },
   {
@@ -8127,101 +8098,20 @@ window.SCHEDULE_DATA = {
   {
    "league": "PD",
    "matchday": 16,
-   "utc": "2026-12-13T14:00:00Z",
-   "home": "エスパニョール",
-   "away": "セルタ",
-   "venue": "ＲＣＤＥスタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 16,
-   "utc": "2026-12-13T14:00:00Z",
-   "home": "マラガ",
-   "away": "バルセロナ",
-   "venue": "ラ・ロサレダ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 16,
-   "utc": "2026-12-13T14:00:00Z",
-   "home": "レアル・マドリード",
-   "away": "オサスナ",
-   "venue": "サンティアゴ・ベルナベウ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 16,
-   "utc": "2026-12-13T14:00:00Z",
-   "home": "デポルティボ",
-   "away": "アスレティック・ビルバオ",
-   "venue": "リアソール",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 16,
-   "utc": "2026-12-13T14:00:00Z",
-   "home": "レバンテ",
-   "away": "アラベス",
-   "venue": "シウタット・デ・バレンシア",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 16,
-   "utc": "2026-12-13T14:00:00Z",
-   "home": "エルチェ",
-   "away": "セビージャ",
-   "venue": "マルティネス・バレロ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 16,
-   "utc": "2026-12-13T14:00:00Z",
-   "home": "ビジャレアル",
-   "away": "ラージョ・バジェカーノ",
-   "venue": "エスタディオ・デ・ラ・セラミカ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 16,
-   "utc": "2026-12-13T14:00:00Z",
-   "home": "ベティス",
-   "away": "ラシン・サンタンデール",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 16,
-   "utc": "2026-12-13T14:00:00Z",
-   "home": "レアル・ソシエダ",
-   "away": "ヘタフェ",
-   "venue": "レアレ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 16,
-   "utc": "2026-12-13T14:00:00Z",
+   "utc": "2026-12-13T13:00:00Z",
    "home": "アトレティコ・マドリード",
    "away": "バレンシア",
    "venue": "メトロポリターノ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 14,
+   "utc": "2026-12-13T14:00:00Z",
+   "home": "ロリアン",
+   "away": "リール",
+   "venue": "スタッド・デュ・ムストワール",
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -8260,6 +8150,42 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "BL1",
+   "matchday": 13,
+   "utc": "2026-12-13T14:30:00Z",
+   "home": "マインツ",
+   "away": "フライブルク",
+   "venue": "メーヴァ・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 16,
+   "utc": "2026-12-13T15:15:00Z",
+   "home": "デポルティボ",
+   "away": "アスレティック・ビルバオ",
+   "venue": "リアソール",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 14,
+   "utc": "2026-12-13T16:15:00Z",
+   "home": "レンヌ",
+   "away": "モナコ",
+   "venue": "ロアゾン・パルク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 13,
+   "utc": "2026-12-13T16:30:00Z",
+   "home": "ホッフェンハイム",
+   "away": "バイエルン",
+   "venue": "プレゼロ・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "PL",
    "matchday": 15,
    "utc": "2026-12-13T16:30:00Z",
@@ -8275,6 +8201,24 @@ window.SCHEDULE_DATA = {
    "home": "パルマ",
    "away": "フィオレンティーナ",
    "venue": "エンニオ・タルディーニ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 16,
+   "utc": "2026-12-13T17:30:00Z",
+   "home": "レアル・ソシエダ",
+   "away": "ヘタフェ",
+   "venue": "レアレ・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 13,
+   "utc": "2026-12-13T18:30:00Z",
+   "home": "ヴェルダー・ブレーメン",
+   "away": "レバークーゼン",
+   "venue": "ヴェーザーシュタディオン",
    "status": "SCHEDULED"
   },
   {
@@ -8305,6 +8249,15 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "PD",
+   "matchday": 16,
+   "utc": "2026-12-13T20:00:00Z",
+   "home": "レアル・マドリード",
+   "away": "オサスナ",
+   "venue": "サンティアゴ・ベルナベウ",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "SA",
    "matchday": 15,
    "utc": "2026-12-14T17:30:00Z",
@@ -8320,6 +8273,15 @@ window.SCHEDULE_DATA = {
    "home": "ユヴェントス",
    "away": "モンツァ",
    "venue": "アリアンツ・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 16,
+   "utc": "2026-12-14T20:00:00Z",
+   "home": "エスパニョール",
+   "away": "セルタ",
+   "venue": "ＲＣＤＥスタジアム",
    "status": "SCHEDULED"
   },
   {
@@ -8347,6 +8309,33 @@ window.SCHEDULE_DATA = {
    "home": "ガンバ大阪",
    "away": "柏レイソル",
    "venue": "パナソニック スタジアム 吹田",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 16,
+   "utc": "2026-12-18T17:30:00Z",
+   "home": "フロジノーネ",
+   "away": "ラツィオ",
+   "venue": "ベニート・スティルペ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 14,
+   "utc": "2026-12-18T19:30:00Z",
+   "home": "バイエルン",
+   "away": "ヴェルダー・ブレーメン",
+   "venue": "アリアンツ・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 16,
+   "utc": "2026-12-18T19:45:00Z",
+   "home": "レッチェ",
+   "away": "インテル",
+   "venue": "ヴィア・デル・マーレ",
    "status": "SCHEDULED"
   },
   {
@@ -8449,94 +8438,58 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
-   "league": "BL1",
-   "matchday": 14,
+   "league": "PD",
+   "matchday": 17,
+   "utc": "2026-12-19T13:00:00Z",
+   "home": "セビージャ",
+   "away": "ラシン・サンタンデール",
+   "venue": "ラモン・サンチェス・ピスフアン",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 16,
    "utc": "2026-12-19T14:00:00Z",
-   "home": "シャルケ",
-   "away": "ボルシアＭＧ",
-   "venue": "フェルティンス・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "home": "サッスオーロ",
+   "away": "パルマ",
+   "venue": "マペイ・スタジアム",
+   "status": "SCHEDULED"
   },
   {
    "league": "BL1",
    "matchday": 14,
-   "utc": "2026-12-19T14:00:00Z",
-   "home": "バイエルン",
-   "away": "ヴェルダー・ブレーメン",
-   "venue": "アリアンツ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 14,
-   "utc": "2026-12-19T14:00:00Z",
+   "utc": "2026-12-19T14:30:00Z",
    "home": "エルフェアスベルク",
    "away": "ハンブルガーＳＶ",
    "venue": "ウルスアパルク",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "BL1",
    "matchday": 14,
-   "utc": "2026-12-19T14:00:00Z",
+   "utc": "2026-12-19T14:30:00Z",
    "home": "レバークーゼン",
    "away": "フランクフルト",
    "venue": "バイアレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "BL1",
    "matchday": 14,
-   "utc": "2026-12-19T14:00:00Z",
-   "home": "フライブルク",
-   "away": "シュトゥットガルト",
-   "venue": "ヨーロッパ・パルク・シュタディオン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 14,
-   "utc": "2026-12-19T14:00:00Z",
-   "home": "ライプツィヒ",
-   "away": "ドルトムント",
-   "venue": "レッドブル・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 14,
-   "utc": "2026-12-19T14:00:00Z",
+   "utc": "2026-12-19T14:30:00Z",
    "home": "マインツ",
    "away": "ケルン",
    "venue": "メーヴァ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "BL1",
    "matchday": 14,
-   "utc": "2026-12-19T14:00:00Z",
-   "home": "ウニオン・ベルリン",
-   "away": "ホッフェンハイム",
-   "venue": "アルテ・フェルスターライ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 14,
-   "utc": "2026-12-19T14:00:00Z",
+   "utc": "2026-12-19T14:30:00Z",
    "home": "アウクスブルク",
    "away": "パーダーボルン",
    "venue": "ＷＷＫアレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -8566,6 +8519,42 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "PD",
+   "matchday": 17,
+   "utc": "2026-12-19T15:15:00Z",
+   "home": "バレンシア",
+   "away": "エスパニョール",
+   "venue": "メスタージャ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 16,
+   "utc": "2026-12-19T17:00:00Z",
+   "home": "ミラン",
+   "away": "コモ",
+   "venue": "サン・シーロ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 14,
+   "utc": "2026-12-19T17:30:00Z",
+   "home": "ライプツィヒ",
+   "away": "ドルトムント",
+   "venue": "レッドブル・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 17,
+   "utc": "2026-12-19T17:30:00Z",
+   "home": "オサスナ",
+   "away": "ビジャレアル",
+   "venue": "エル・サダル",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "PL",
    "matchday": 16,
    "utc": "2026-12-19T17:30:00Z",
@@ -8575,14 +8564,39 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "SA",
+   "matchday": 16,
+   "utc": "2026-12-19T19:45:00Z",
+   "home": "ローマ",
+   "away": "ユヴェントス",
+   "venue": "スタディオ・オリンピコ",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "PD",
    "matchday": 17,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "アスレティック・ビルバオ",
-   "away": "ベティス",
-   "venue": "サン・マメス",
-   "status": "SCHEDULED",
-   "tbd": true
+   "utc": "2026-12-19T20:00:00Z",
+   "home": "バルセロナ",
+   "away": "レアル・ソシエダ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 16,
+   "utc": "2026-12-20T11:30:00Z",
+   "home": "フィオレンティーナ",
+   "away": "ボローニャ",
+   "venue": "アルテミオ・フランキ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 17,
+   "utc": "2026-12-20T13:00:00Z",
+   "home": "ラージョ・バジェカーノ",
+   "away": "マラガ",
+   "venue": "バジェカス",
+   "status": "SCHEDULED"
   },
   {
    "league": "PD",
@@ -8591,85 +8605,6 @@ window.SCHEDULE_DATA = {
    "home": "ヘタフェ",
    "away": "レバンテ",
    "venue": "コリセウム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 17,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "アラベス",
-   "away": "エルチェ",
-   "venue": "メンディソローサ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 17,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "バレンシア",
-   "away": "エスパニョール",
-   "venue": "メスタージャ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 17,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "オサスナ",
-   "away": "ビジャレアル",
-   "venue": "エル・サダル",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 17,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "バルセロナ",
-   "away": "レアル・ソシエダ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 17,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "セルタ",
-   "away": "アトレティコ・マドリード",
-   "venue": "バライードス",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 17,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "ラージョ・バジェカーノ",
-   "away": "マラガ",
-   "venue": "バジェカス",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 17,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "デポルティボ",
-   "away": "レアル・マドリード",
-   "venue": "リアソール",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 17,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "セビージャ",
-   "away": "ラシン・サンタンデール",
-   "venue": "ラモン・サンチェス・ピスフアン",
    "status": "SCHEDULED",
    "tbd": true
   },
@@ -8704,91 +8639,10 @@ window.SCHEDULE_DATA = {
    "league": "SA",
    "matchday": 16,
    "utc": "2026-12-20T14:00:00Z",
-   "home": "ミラン",
-   "away": "コモ",
-   "venue": "サン・シーロ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 16,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "サッスオーロ",
-   "away": "パルマ",
-   "venue": "マペイ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 16,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "ローマ",
-   "away": "ユヴェントス",
-   "venue": "スタディオ・オリンピコ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 16,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "フロジノーネ",
-   "away": "ラツィオ",
-   "venue": "ベニート・スティルペ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 16,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "アタランタ",
-   "away": "ナポリ",
-   "venue": "ジェイビス・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 16,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "フィオレンティーナ",
-   "away": "ボローニャ",
-   "venue": "アルテミオ・フランキ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 16,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "ジェノア",
-   "away": "ウディネーゼ",
-   "venue": "ルイジ・フェッラーリス",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 16,
-   "utc": "2026-12-20T14:00:00Z",
-   "home": "レッチェ",
-   "away": "インテル",
-   "venue": "ヴィア・デル・マーレ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 16,
-   "utc": "2026-12-20T14:00:00Z",
    "home": "トリノ",
    "away": "カリアリ",
    "venue": "スタディオ・オリンピコ・グランデ・トリノ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "SA",
@@ -8797,8 +8651,34 @@ window.SCHEDULE_DATA = {
    "home": "ヴェネツィア",
    "away": "モンツァ",
    "venue": "ピエルルイジ・ペンツォ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 14,
+   "utc": "2026-12-20T14:30:00Z",
+   "home": "フライブルク",
+   "away": "シュトゥットガルト",
+   "venue": "ヨーロッパ・パルク・シュタディオン",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 17,
+   "utc": "2026-12-20T15:15:00Z",
+   "home": "セルタ",
+   "away": "アトレティコ・マドリード",
+   "venue": "バライードス",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 14,
+   "utc": "2026-12-20T16:30:00Z",
+   "home": "ウニオン・ベルリン",
+   "away": "ホッフェンハイム",
+   "venue": "アルテ・フェルスターライ",
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -8807,6 +8687,60 @@ window.SCHEDULE_DATA = {
    "home": "アーセナル",
    "away": "マンチェスター・ユナイテッド",
    "venue": "エミレーツ・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 16,
+   "utc": "2026-12-20T17:00:00Z",
+   "home": "ジェノア",
+   "away": "ウディネーゼ",
+   "venue": "ルイジ・フェッラーリス",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 17,
+   "utc": "2026-12-20T17:30:00Z",
+   "home": "アラベス",
+   "away": "エルチェ",
+   "venue": "メンディソローサ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 14,
+   "utc": "2026-12-20T18:30:00Z",
+   "home": "シャルケ",
+   "away": "ボルシアＭＧ",
+   "venue": "フェルティンス・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 16,
+   "utc": "2026-12-20T19:45:00Z",
+   "home": "アタランタ",
+   "away": "ナポリ",
+   "venue": "ジェイビス・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 17,
+   "utc": "2026-12-20T20:00:00Z",
+   "home": "デポルティボ",
+   "away": "レアル・マドリード",
+   "venue": "リアソール",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 17,
+   "utc": "2026-12-21T20:00:00Z",
+   "home": "アスレティック・ビルバオ",
+   "away": "ベティス",
+   "venue": "サン・マメス",
    "status": "SCHEDULED"
   },
   {
@@ -9008,6 +8942,15 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "SA",
+   "matchday": 17,
+   "utc": "2027-01-02T11:30:00Z",
+   "home": "カリアリ",
+   "away": "ジェノア",
+   "venue": "ウニポル・ドムス",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "PL",
    "matchday": 19,
    "utc": "2027-01-02T12:30:00Z",
@@ -9017,84 +8960,31 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
-   "league": "FL1",
-   "matchday": 15,
-   "utc": "2027-01-02T14:00:00Z",
-   "home": "ル・マン",
-   "away": "リヨン",
-   "venue": "ＭＭＡレナ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "league": "PD",
+   "matchday": 18,
+   "utc": "2027-01-02T13:00:00Z",
+   "home": "ラージョ・バジェカーノ",
+   "away": "アトレティコ・マドリード",
+   "venue": "バジェカス",
+   "status": "SCHEDULED"
   },
   {
-   "league": "FL1",
-   "matchday": 15,
+   "league": "SA",
+   "matchday": 17,
    "utc": "2027-01-02T14:00:00Z",
-   "home": "ブレスト",
-   "away": "マルセイユ",
-   "venue": "スタッド・フランシス・ル・ブレ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "home": "トリノ",
+   "away": "ヴェネツィア",
+   "venue": "スタディオ・オリンピコ・グランデ・トリノ",
+   "status": "SCHEDULED"
   },
   {
-   "league": "FL1",
-   "matchday": 15,
+   "league": "SA",
+   "matchday": 17,
    "utc": "2027-01-02T14:00:00Z",
-   "home": "トロワ",
-   "away": "レンヌ",
-   "venue": "スタッド・ド・ローブ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 15,
-   "utc": "2027-01-02T14:00:00Z",
-   "home": "トゥールーズ",
-   "away": "アンジェ",
-   "venue": "スタジアム・ド・トゥールーズ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 15,
-   "utc": "2027-01-02T14:00:00Z",
-   "home": "モナコ",
-   "away": "ニース",
-   "venue": "スタッド・ルイ２世",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 15,
-   "utc": "2027-01-02T14:00:00Z",
-   "home": "パリＦＣ",
-   "away": "ル・アーヴル",
-   "venue": "スタッド・ジャン・ブアン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 15,
-   "utc": "2027-01-02T14:00:00Z",
-   "home": "ロリアン",
-   "away": "オセール",
-   "venue": "スタッド・デュ・ムストワール",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 15,
-   "utc": "2027-01-02T14:00:00Z",
-   "home": "リール",
-   "away": "ストラスブール",
-   "venue": "スタッド・ピエール・モーロワ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "home": "フィオレンティーナ",
+   "away": "ラツィオ",
+   "venue": "アルテミオ・フランキ",
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -9142,6 +9032,42 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "PD",
+   "matchday": 18,
+   "utc": "2027-01-02T15:15:00Z",
+   "home": "レバンテ",
+   "away": "バレンシア",
+   "venue": "シウタット・デ・バレンシア",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 15,
+   "utc": "2027-01-02T16:00:00Z",
+   "home": "ブレスト",
+   "away": "マルセイユ",
+   "venue": "スタッド・フランシス・ル・ブレ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 17,
+   "utc": "2027-01-02T17:00:00Z",
+   "home": "ローマ",
+   "away": "フロジノーネ",
+   "venue": "スタディオ・オリンピコ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 18,
+   "utc": "2027-01-02T17:30:00Z",
+   "home": "レアル・ソシエダ",
+   "away": "オサスナ",
+   "venue": "レアレ・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "PL",
    "matchday": 19,
    "utc": "2027-01-02T17:30:00Z",
@@ -9151,103 +9077,94 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
-   "league": "PD",
-   "matchday": 18,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "レアル・マドリード",
-   "away": "ヘタフェ",
-   "venue": "サンティアゴ・ベルナベウ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "league": "SA",
+   "matchday": 17,
+   "utc": "2027-01-02T19:45:00Z",
+   "home": "モンツァ",
+   "away": "ミラン",
+   "venue": "ウ・パワー・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 15,
+   "utc": "2027-01-02T20:00:00Z",
+   "home": "トロワ",
+   "away": "レンヌ",
+   "venue": "スタッド・ド・ローブ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 15,
+   "utc": "2027-01-02T20:00:00Z",
+   "home": "トゥールーズ",
+   "away": "アンジェ",
+   "venue": "スタジアム・ド・トゥールーズ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 15,
+   "utc": "2027-01-02T20:00:00Z",
+   "home": "モナコ",
+   "away": "ニース",
+   "venue": "スタッド・ルイ２世",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 15,
+   "utc": "2027-01-02T20:00:00Z",
+   "home": "パリＦＣ",
+   "away": "ル・アーヴル",
+   "venue": "スタッド・ジャン・ブアン",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 15,
+   "utc": "2027-01-02T20:00:00Z",
+   "home": "ロリアン",
+   "away": "オセール",
+   "venue": "スタッド・デュ・ムストワール",
+   "status": "SCHEDULED"
   },
   {
    "league": "PD",
    "matchday": 18,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "レアル・ソシエダ",
-   "away": "オサスナ",
-   "venue": "レアレ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 18,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "レバンテ",
-   "away": "バレンシア",
-   "venue": "シウタット・デ・バレンシア",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 18,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "ラシン・サンタンデール",
-   "away": "アスレティック・ビルバオ",
-   "venue": "エル・サルディネロ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 18,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "マラガ",
-   "away": "エルチェ",
-   "venue": "ラ・ロサレダ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 18,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "ベティス",
-   "away": "アラベス",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 18,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "セルタ",
-   "away": "デポルティボ",
-   "venue": "バライードス",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 18,
-   "utc": "2027-01-03T14:00:00Z",
+   "utc": "2027-01-02T20:00:00Z",
    "home": "エスパニョール",
    "away": "バルセロナ",
    "venue": "ＲＣＤＥスタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 17,
+   "utc": "2027-01-03T11:30:00Z",
+   "home": "インテル",
+   "away": "サッスオーロ",
+   "venue": "サン・シーロ",
+   "status": "SCHEDULED"
   },
   {
    "league": "PD",
    "matchday": 18,
-   "utc": "2027-01-03T14:00:00Z",
+   "utc": "2027-01-03T13:00:00Z",
    "home": "ビジャレアル",
    "away": "セビージャ",
    "venue": "エスタディオ・デ・ラ・セラミカ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
-   "league": "PD",
-   "matchday": 18,
+   "league": "FL1",
+   "matchday": 15,
    "utc": "2027-01-03T14:00:00Z",
-   "home": "ラージョ・バジェカーノ",
-   "away": "アトレティコ・マドリード",
-   "venue": "バジェカス",
-   "status": "SCHEDULED",
-   "tbd": true
+   "home": "ル・マン",
+   "away": "リヨン",
+   "venue": "ＭＭＡレナ",
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -9265,8 +9182,7 @@ window.SCHEDULE_DATA = {
    "home": "ウディネーゼ",
    "away": "アタランタ",
    "venue": "ブルーエナジー・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "SA",
@@ -9275,88 +9191,25 @@ window.SCHEDULE_DATA = {
    "home": "コモ",
    "away": "レッチェ",
    "venue": "ジュゼッペ・シニガリア",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
-   "league": "SA",
-   "matchday": 17,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "ローマ",
-   "away": "フロジノーネ",
-   "venue": "スタディオ・オリンピコ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "league": "PD",
+   "matchday": 18,
+   "utc": "2027-01-03T15:15:00Z",
+   "home": "レアル・マドリード",
+   "away": "ヘタフェ",
+   "venue": "サンティアゴ・ベルナベウ",
+   "status": "SCHEDULED"
   },
   {
-   "league": "SA",
-   "matchday": 17,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "パルマ",
-   "away": "ナポリ",
-   "venue": "エンニオ・タルディーニ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 17,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "カリアリ",
-   "away": "ジェノア",
-   "venue": "ウニポル・ドムス",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 17,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "トリノ",
-   "away": "ヴェネツィア",
-   "venue": "スタディオ・オリンピコ・グランデ・トリノ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 17,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "モンツァ",
-   "away": "ミラン",
-   "venue": "ウ・パワー・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 17,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "インテル",
-   "away": "サッスオーロ",
-   "venue": "サン・シーロ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 17,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "ボローニャ",
-   "away": "ユヴェントス",
-   "venue": "レナート・ダッラーラ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 17,
-   "utc": "2027-01-03T14:00:00Z",
-   "home": "フィオレンティーナ",
-   "away": "ラツィオ",
-   "venue": "アルテミオ・フランキ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "league": "FL1",
+   "matchday": 15,
+   "utc": "2027-01-03T16:15:00Z",
+   "home": "リール",
+   "away": "ストラスブール",
+   "venue": "スタッド・ピエール・モーロワ",
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -9368,12 +9221,83 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "SA",
+   "matchday": 17,
+   "utc": "2027-01-03T17:00:00Z",
+   "home": "パルマ",
+   "away": "ナポリ",
+   "venue": "エンニオ・タルディーニ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 18,
+   "utc": "2027-01-03T17:30:00Z",
+   "home": "ラシン・サンタンデール",
+   "away": "アスレティック・ビルバオ",
+   "venue": "エル・サルディネロ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 18,
+   "utc": "2027-01-03T17:30:00Z",
+   "home": "マラガ",
+   "away": "エルチェ",
+   "venue": "ラ・ロサレダ",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "FL1",
    "matchday": 15,
    "utc": "2027-01-03T19:45:00Z",
    "home": "ランス",
    "away": "パリ・サンジェルマン",
    "venue": "スタッド・ボラール＝ドレリス",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 17,
+   "utc": "2027-01-03T19:45:00Z",
+   "home": "ボローニャ",
+   "away": "ユヴェントス",
+   "venue": "レナート・ダッラーラ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 18,
+   "utc": "2027-01-03T20:00:00Z",
+   "home": "セルタ",
+   "away": "デポルティボ",
+   "venue": "バライードス",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PD",
+   "matchday": 18,
+   "utc": "2027-01-04T20:00:00Z",
+   "home": "ベティス",
+   "away": "アラベス",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 18,
+   "utc": "2027-01-05T17:30:00Z",
+   "home": "ジェノア",
+   "away": "モンツァ",
+   "venue": "ルイジ・フェッラーリス",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 18,
+   "utc": "2027-01-05T17:30:00Z",
+   "home": "ヴェネツィア",
+   "away": "ローマ",
+   "venue": "ピエルルイジ・ペンツォ",
    "status": "SCHEDULED"
   },
   {
@@ -9410,6 +9334,15 @@ window.SCHEDULE_DATA = {
    "home": "エヴァートン",
    "away": "アストン・ヴィラ",
    "venue": "ヒル・ディキンソン・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 18,
+   "utc": "2027-01-05T19:45:00Z",
+   "home": "ミラン",
+   "away": "フィオレンティーナ",
+   "venue": "サン・シーロ",
    "status": "SCHEDULED"
   },
   {
@@ -9424,92 +9357,20 @@ window.SCHEDULE_DATA = {
   {
    "league": "SA",
    "matchday": 18,
+   "utc": "2027-01-06T11:30:00Z",
+   "home": "ユヴェントス",
+   "away": "トリノ",
+   "venue": "アリアンツ・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 18,
    "utc": "2027-01-06T14:00:00Z",
    "home": "フロジノーネ",
    "away": "ボローニャ",
    "venue": "ベニート・スティルペ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 18,
-   "utc": "2027-01-06T14:00:00Z",
-   "home": "サッスオーロ",
-   "away": "ウディネーゼ",
-   "venue": "マペイ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 18,
-   "utc": "2027-01-06T14:00:00Z",
-   "home": "ジェノア",
-   "away": "モンツァ",
-   "venue": "ルイジ・フェッラーリス",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 18,
-   "utc": "2027-01-06T14:00:00Z",
-   "home": "ヴェネツィア",
-   "away": "ローマ",
-   "venue": "ピエルルイジ・ペンツォ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 18,
-   "utc": "2027-01-06T14:00:00Z",
-   "home": "ナポリ",
-   "away": "カリアリ",
-   "venue": "スタディオ・マラドーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 18,
-   "utc": "2027-01-06T14:00:00Z",
-   "home": "ミラン",
-   "away": "フィオレンティーナ",
-   "venue": "サン・シーロ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 18,
-   "utc": "2027-01-06T14:00:00Z",
-   "home": "ユヴェントス",
-   "away": "トリノ",
-   "venue": "アリアンツ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 18,
-   "utc": "2027-01-06T14:00:00Z",
-   "home": "アタランタ",
-   "away": "コモ",
-   "venue": "ジェイビス・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 18,
-   "utc": "2027-01-06T14:00:00Z",
-   "home": "ラツィオ",
-   "away": "インテル",
-   "venue": "スタディオ・オリンピコ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "SA",
@@ -9518,8 +9379,16 @@ window.SCHEDULE_DATA = {
    "home": "レッチェ",
    "away": "パルマ",
    "venue": "ヴィア・デル・マーレ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 18,
+   "utc": "2027-01-06T17:00:00Z",
+   "home": "アタランタ",
+   "away": "コモ",
+   "venue": "ジェイビス・スタジアム",
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -9549,12 +9418,39 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "SA",
+   "matchday": 18,
+   "utc": "2027-01-06T19:45:00Z",
+   "home": "ラツィオ",
+   "away": "インテル",
+   "venue": "スタディオ・オリンピコ",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "PL",
    "matchday": 20,
    "utc": "2027-01-06T20:15:00Z",
    "home": "リーズ",
    "away": "マンチェスター・シティ",
    "venue": "エランド・ロード",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 18,
+   "utc": "2027-01-07T17:30:00Z",
+   "home": "サッスオーロ",
+   "away": "ウディネーゼ",
+   "venue": "マペイ・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 18,
+   "utc": "2027-01-07T19:45:00Z",
+   "home": "ナポリ",
+   "away": "カリアリ",
+   "venue": "スタディオ・マラドーナ",
    "status": "SCHEDULED"
   },
   {
@@ -9569,92 +9465,101 @@ window.SCHEDULE_DATA = {
   {
    "league": "BL1",
    "matchday": 15,
-   "utc": "2027-01-09T14:00:00Z",
-   "home": "シュトゥットガルト",
-   "away": "アウクスブルク",
-   "venue": "ＭＨＰアレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 15,
-   "utc": "2027-01-09T14:00:00Z",
-   "home": "ハンブルガーＳＶ",
-   "away": "レバークーゼン",
-   "venue": "フォルクスパルクシュタディオン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 15,
-   "utc": "2027-01-09T14:00:00Z",
-   "home": "ケルン",
-   "away": "フライブルク",
-   "venue": "ラインエネルギーシュタディオン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 15,
-   "utc": "2027-01-09T14:00:00Z",
-   "home": "フランクフルト",
-   "away": "シャルケ",
-   "venue": "ドイチェ・バンク・パルク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 15,
-   "utc": "2027-01-09T14:00:00Z",
-   "home": "ホッフェンハイム",
-   "away": "エルフェアスベルク",
-   "venue": "プレゼロ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 15,
-   "utc": "2027-01-09T14:00:00Z",
-   "home": "ボルシアＭＧ",
-   "away": "バイエルン",
-   "venue": "ボルシア・パルク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 15,
-   "utc": "2027-01-09T14:00:00Z",
+   "utc": "2027-01-08T19:30:00Z",
    "home": "ドルトムント",
    "away": "マインツ",
    "venue": "ジグナル・イドゥナ・パルク",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 19,
+   "utc": "2027-01-09T14:00:00Z",
+   "home": "モンツァ",
+   "away": "フロジノーネ",
+   "venue": "ウ・パワー・スタジアム",
+   "status": "SCHEDULED"
   },
   {
    "league": "BL1",
    "matchday": 15,
-   "utc": "2027-01-09T14:00:00Z",
-   "home": "ヴェルダー・ブレーメン",
-   "away": "ウニオン・ベルリン",
-   "venue": "ヴェーザーシュタディオン",
-   "status": "SCHEDULED",
-   "tbd": true
+   "utc": "2027-01-09T14:30:00Z",
+   "home": "シュトゥットガルト",
+   "away": "アウクスブルク",
+   "venue": "ＭＨＰアレーナ",
+   "status": "SCHEDULED"
   },
   {
    "league": "BL1",
    "matchday": 15,
-   "utc": "2027-01-09T14:00:00Z",
+   "utc": "2027-01-09T14:30:00Z",
+   "home": "ケルン",
+   "away": "フライブルク",
+   "venue": "ラインエネルギーシュタディオン",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 15,
+   "utc": "2027-01-09T14:30:00Z",
+   "home": "フランクフルト",
+   "away": "シャルケ",
+   "venue": "ドイチェ・バンク・パルク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 15,
+   "utc": "2027-01-09T14:30:00Z",
+   "home": "ホッフェンハイム",
+   "away": "エルフェアスベルク",
+   "venue": "プレゼロ・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 15,
+   "utc": "2027-01-09T14:30:00Z",
    "home": "パーダーボルン",
    "away": "ライプツィヒ",
    "venue": "ホーム・デルーフ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 19,
+   "utc": "2027-01-09T17:00:00Z",
+   "home": "ローマ",
+   "away": "ミラン",
+   "venue": "スタディオ・オリンピコ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 15,
+   "utc": "2027-01-09T17:30:00Z",
+   "home": "ボルシアＭＧ",
+   "away": "バイエルン",
+   "venue": "ボルシア・パルク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 19,
+   "utc": "2027-01-09T19:45:00Z",
+   "home": "ボローニャ",
+   "away": "ジェノア",
+   "venue": "レナート・ダッラーラ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 19,
+   "utc": "2027-01-10T11:30:00Z",
+   "home": "コモ",
+   "away": "ラツィオ",
+   "venue": "ジュゼッペ・シニガリア",
+   "status": "SCHEDULED"
   },
   {
    "league": "PD",
@@ -9763,48 +9668,7 @@ window.SCHEDULE_DATA = {
    "home": "フィオレンティーナ",
    "away": "レッチェ",
    "venue": "アルテミオ・フランキ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 19,
-   "utc": "2027-01-10T14:00:00Z",
-   "home": "ウディネーゼ",
-   "away": "ナポリ",
-   "venue": "ブルーエナジー・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 19,
-   "utc": "2027-01-10T14:00:00Z",
-   "home": "トリノ",
-   "away": "アタランタ",
-   "venue": "スタディオ・オリンピコ・グランデ・トリノ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 19,
-   "utc": "2027-01-10T14:00:00Z",
-   "home": "モンツァ",
-   "away": "フロジノーネ",
-   "venue": "ウ・パワー・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 19,
-   "utc": "2027-01-10T14:00:00Z",
-   "home": "インテル",
-   "away": "ユヴェントス",
-   "venue": "サン・シーロ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "SA",
@@ -9813,318 +9677,205 @@ window.SCHEDULE_DATA = {
    "home": "パルマ",
    "away": "ヴェネツィア",
    "venue": "エンニオ・タルディーニ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 15,
+   "utc": "2027-01-10T14:30:00Z",
+   "home": "ヴェルダー・ブレーメン",
+   "away": "ウニオン・ベルリン",
+   "venue": "ヴェーザーシュタディオン",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 15,
+   "utc": "2027-01-10T16:30:00Z",
+   "home": "ハンブルガーＳＶ",
+   "away": "レバークーゼン",
+   "venue": "フォルクスパルクシュタディオン",
+   "status": "SCHEDULED"
   },
   {
    "league": "SA",
    "matchday": 19,
-   "utc": "2027-01-10T14:00:00Z",
-   "home": "ボローニャ",
-   "away": "ジェノア",
-   "venue": "レナート・ダッラーラ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "utc": "2027-01-10T17:00:00Z",
+   "home": "トリノ",
+   "away": "アタランタ",
+   "venue": "スタディオ・オリンピコ・グランデ・トリノ",
+   "status": "SCHEDULED"
   },
   {
    "league": "SA",
    "matchday": 19,
-   "utc": "2027-01-10T14:00:00Z",
+   "utc": "2027-01-10T19:45:00Z",
+   "home": "インテル",
+   "away": "ユヴェントス",
+   "venue": "サン・シーロ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "SA",
+   "matchday": 19,
+   "utc": "2027-01-11T17:30:00Z",
    "home": "カリアリ",
    "away": "サッスオーロ",
    "venue": "ウニポル・ドムス",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "SA",
    "matchday": 19,
-   "utc": "2027-01-10T14:00:00Z",
-   "home": "コモ",
-   "away": "ラツィオ",
-   "venue": "ジュゼッペ・シニガリア",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "SA",
-   "matchday": 19,
-   "utc": "2027-01-10T14:00:00Z",
-   "home": "ローマ",
-   "away": "ミラン",
-   "venue": "スタディオ・オリンピコ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "utc": "2027-01-11T19:45:00Z",
+   "home": "ウディネーゼ",
+   "away": "ナポリ",
+   "venue": "ブルーエナジー・スタジアム",
+   "status": "SCHEDULED"
   },
   {
    "league": "BL1",
    "matchday": 16,
-   "utc": "2027-01-13T14:00:00Z",
-   "home": "マインツ",
-   "away": "ホッフェンハイム",
-   "venue": "メーヴァ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 16,
-   "utc": "2027-01-13T14:00:00Z",
-   "home": "フライブルク",
-   "away": "ハンブルガーＳＶ",
-   "venue": "ヨーロッパ・パルク・シュタディオン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 16,
-   "utc": "2027-01-13T14:00:00Z",
-   "home": "シャルケ",
-   "away": "ヴェルダー・ブレーメン",
-   "venue": "フェルティンス・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 16,
-   "utc": "2027-01-13T14:00:00Z",
+   "utc": "2027-01-12T17:30:00Z",
    "home": "ライプツィヒ",
    "away": "シュトゥットガルト",
    "venue": "レッドブル・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "BL1",
    "matchday": 16,
-   "utc": "2027-01-13T14:00:00Z",
-   "home": "ウニオン・ベルリン",
-   "away": "パーダーボルン",
-   "venue": "アルテ・フェルスターライ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "utc": "2027-01-12T19:30:00Z",
+   "home": "マインツ",
+   "away": "ホッフェンハイム",
+   "venue": "メーヴァ・アレーナ",
+   "status": "SCHEDULED"
   },
   {
    "league": "BL1",
    "matchday": 16,
-   "utc": "2027-01-13T14:00:00Z",
-   "home": "バイエルン",
-   "away": "レバークーゼン",
-   "venue": "アリアンツ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 16,
-   "utc": "2027-01-13T14:00:00Z",
+   "utc": "2027-01-12T19:30:00Z",
    "home": "アウクスブルク",
    "away": "ボルシアＭＧ",
    "venue": "ＷＷＫアレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "BL1",
    "matchday": 16,
-   "utc": "2027-01-13T14:00:00Z",
-   "home": "エルフェアスベルク",
-   "away": "フランクフルト",
-   "venue": "ウルスアパルク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 16,
-   "utc": "2027-01-13T14:00:00Z",
+   "utc": "2027-01-12T19:30:00Z",
    "home": "ケルン",
    "away": "ドルトムント",
    "venue": "ラインエネルギーシュタディオン",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 16,
+   "utc": "2027-01-13T17:30:00Z",
+   "home": "エルフェアスベルク",
+   "away": "フランクフルト",
+   "venue": "ウルスアパルク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 16,
+   "utc": "2027-01-13T19:30:00Z",
+   "home": "フライブルク",
+   "away": "ハンブルガーＳＶ",
+   "venue": "ヨーロッパ・パルク・シュタディオン",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 16,
+   "utc": "2027-01-13T19:30:00Z",
+   "home": "ウニオン・ベルリン",
+   "away": "パーダーボルン",
+   "venue": "アルテ・フェルスターライ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 16,
+   "utc": "2027-01-13T19:30:00Z",
+   "home": "バイエルン",
+   "away": "レバークーゼン",
+   "venue": "アリアンツ・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 16,
+   "utc": "2027-01-14T19:30:00Z",
+   "home": "シャルケ",
+   "away": "ヴェルダー・ブレーメン",
+   "venue": "フェルティンス・アレーナ",
+   "status": "SCHEDULED"
   },
   {
    "league": "BL1",
    "matchday": 17,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "ヴェルダー・ブレーメン",
-   "away": "エルフェアスベルク",
-   "venue": "ヴェーザーシュタディオン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 17,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "フランクフルト",
-   "away": "バイエルン",
-   "venue": "ドイチェ・バンク・パルク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 17,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "パーダーボルン",
-   "away": "ケルン",
-   "venue": "ホーム・デルーフ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 17,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "ホッフェンハイム",
-   "away": "ライプツィヒ",
-   "venue": "プレゼロ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 17,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "レバークーゼン",
-   "away": "シャルケ",
-   "venue": "バイアレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 17,
-   "utc": "2027-01-16T14:00:00Z",
+   "utc": "2027-01-15T19:30:00Z",
    "home": "シュトゥットガルト",
    "away": "マインツ",
    "venue": "ＭＨＰアレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 17,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "ハンブルガーＳＶ",
-   "away": "アウクスブルク",
-   "venue": "フォルクスパルクシュタディオン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 17,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "ボルシアＭＧ",
-   "away": "ウニオン・ベルリン",
-   "venue": "ボルシア・パルク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "BL1",
-   "matchday": 17,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "ドルトムント",
-   "away": "フライブルク",
-   "venue": "ジグナル・イドゥナ・パルク",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "FL1",
    "matchday": 16,
-   "utc": "2027-01-16T14:00:00Z",
+   "utc": "2027-01-15T19:45:00Z",
    "home": "マルセイユ",
    "away": "リール",
    "venue": "スタッド・ヴェロドローム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
-   "league": "FL1",
-   "matchday": 16,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "リヨン",
-   "away": "ロリアン",
-   "venue": "グルパマ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "league": "BL1",
+   "matchday": 17,
+   "utc": "2027-01-16T14:30:00Z",
+   "home": "パーダーボルン",
+   "away": "ケルン",
+   "venue": "ホーム・デルーフ・アレーナ",
+   "status": "SCHEDULED"
   },
   {
-   "league": "FL1",
-   "matchday": 16,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "パリＦＣ",
-   "away": "トゥールーズ",
-   "venue": "スタッド・ジャン・ブアン",
-   "status": "SCHEDULED",
-   "tbd": true
+   "league": "BL1",
+   "matchday": 17,
+   "utc": "2027-01-16T14:30:00Z",
+   "home": "ホッフェンハイム",
+   "away": "ライプツィヒ",
+   "venue": "プレゼロ・アレーナ",
+   "status": "SCHEDULED"
   },
   {
-   "league": "FL1",
-   "matchday": 16,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "レンヌ",
-   "away": "ランス",
-   "venue": "ロアゾン・パルク",
-   "status": "SCHEDULED",
-   "tbd": true
+   "league": "BL1",
+   "matchday": 17,
+   "utc": "2027-01-16T14:30:00Z",
+   "home": "ハンブルガーＳＶ",
+   "away": "アウクスブルク",
+   "venue": "フォルクスパルクシュタディオン",
+   "status": "SCHEDULED"
   },
   {
-   "league": "FL1",
-   "matchday": 16,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "ニース",
-   "away": "ル・アーヴル",
-   "venue": "アリアンツ・リビエラ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "league": "BL1",
+   "matchday": 17,
+   "utc": "2027-01-16T14:30:00Z",
+   "home": "ボルシアＭＧ",
+   "away": "ウニオン・ベルリン",
+   "venue": "ボルシア・パルク",
+   "status": "SCHEDULED"
   },
   {
-   "league": "FL1",
-   "matchday": 16,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "オセール",
-   "away": "トロワ",
-   "venue": "スタッド・アベ・デシャン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 16,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "ストラスブール",
-   "away": "ル・マン",
-   "venue": "スタッド・ド・ラ・メノー",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 16,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "モナコ",
-   "away": "ブレスト",
-   "venue": "スタッド・ルイ２世",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 16,
-   "utc": "2027-01-16T14:00:00Z",
-   "home": "アンジェ",
-   "away": "パリ・サンジェルマン",
-   "venue": "スタッド・レイモン・コパ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "league": "BL1",
+   "matchday": 17,
+   "utc": "2027-01-16T14:30:00Z",
+   "home": "ドルトムント",
+   "away": "フライブルク",
+   "venue": "ジグナル・イドゥナ・パルク",
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -10225,6 +9976,69 @@ window.SCHEDULE_DATA = {
    "venue": "セント・ジェームズ・パーク",
    "status": "SCHEDULED",
    "tbd": true
+  },
+  {
+   "league": "FL1",
+   "matchday": 16,
+   "utc": "2027-01-16T16:15:00Z",
+   "home": "アンジェ",
+   "away": "パリ・サンジェルマン",
+   "venue": "スタッド・レイモン・コパ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 17,
+   "utc": "2027-01-16T17:30:00Z",
+   "home": "フランクフルト",
+   "away": "バイエルン",
+   "venue": "ドイチェ・バンク・パルク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 16,
+   "utc": "2027-01-16T19:45:00Z",
+   "home": "ニース",
+   "away": "ル・アーヴル",
+   "venue": "アリアンツ・リビエラ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 16,
+   "utc": "2027-01-16T19:45:00Z",
+   "home": "ストラスブール",
+   "away": "ル・マン",
+   "venue": "スタッド・ド・ラ・メノー",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 16,
+   "utc": "2027-01-16T19:45:00Z",
+   "home": "レンヌ",
+   "away": "ランス",
+   "venue": "ロアゾン・パルク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 16,
+   "utc": "2027-01-16T19:45:00Z",
+   "home": "オセール",
+   "away": "トロワ",
+   "venue": "スタッド・アベ・デシャン",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 16,
+   "utc": "2027-01-17T14:00:00Z",
+   "home": "パリＦＣ",
+   "away": "トゥールーズ",
+   "venue": "スタッド・ジャン・ブアン",
+   "status": "SCHEDULED"
   },
   {
    "league": "PD",
@@ -10426,6 +10240,51 @@ window.SCHEDULE_DATA = {
   },
   {
    "league": "BL1",
+   "matchday": 17,
+   "utc": "2027-01-17T14:30:00Z",
+   "home": "ヴェルダー・ブレーメン",
+   "away": "エルフェアスベルク",
+   "venue": "ヴェーザーシュタディオン",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 16,
+   "utc": "2027-01-17T16:15:00Z",
+   "home": "モナコ",
+   "away": "ブレスト",
+   "venue": "スタッド・ルイ２世",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
+   "matchday": 17,
+   "utc": "2027-01-17T16:30:00Z",
+   "home": "レバークーゼン",
+   "away": "シャルケ",
+   "venue": "バイアレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 16,
+   "utc": "2027-01-17T19:45:00Z",
+   "home": "リヨン",
+   "away": "ロリアン",
+   "venue": "グルパマ・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 17,
+   "utc": "2027-01-22T19:45:00Z",
+   "home": "トロワ",
+   "away": "モナコ",
+   "venue": "スタッド・ド・ローブ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "BL1",
    "matchday": 18,
    "utc": "2027-01-23T14:00:00Z",
    "home": "ヴェルダー・ブレーメン",
@@ -10511,96 +10370,6 @@ window.SCHEDULE_DATA = {
    "home": "レバークーゼン",
    "away": "エルフェアスベルク",
    "venue": "バイアレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 17,
-   "utc": "2027-01-23T14:00:00Z",
-   "home": "ル・アーヴル",
-   "away": "レンヌ",
-   "venue": "スタッド・オセアン",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 17,
-   "utc": "2027-01-23T14:00:00Z",
-   "home": "ストラスブール",
-   "away": "リヨン",
-   "venue": "スタッド・ド・ラ・メノー",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 17,
-   "utc": "2027-01-23T14:00:00Z",
-   "home": "リール",
-   "away": "パリＦＣ",
-   "venue": "スタッド・ピエール・モーロワ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 17,
-   "utc": "2027-01-23T14:00:00Z",
-   "home": "ランス",
-   "away": "ブレスト",
-   "venue": "スタッド・ボラール＝ドレリス",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 17,
-   "utc": "2027-01-23T14:00:00Z",
-   "home": "パリ・サンジェルマン",
-   "away": "オセール",
-   "venue": "パルク・デ・プランス",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 17,
-   "utc": "2027-01-23T14:00:00Z",
-   "home": "トロワ",
-   "away": "モナコ",
-   "venue": "スタッド・ド・ローブ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 17,
-   "utc": "2027-01-23T14:00:00Z",
-   "home": "ロリアン",
-   "away": "マルセイユ",
-   "venue": "スタッド・デュ・ムストワール",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 17,
-   "utc": "2027-01-23T14:00:00Z",
-   "home": "ル・マン",
-   "away": "アンジェ",
-   "venue": "ＭＭＡレナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "FL1",
-   "matchday": 17,
-   "utc": "2027-01-23T14:00:00Z",
-   "home": "トゥールーズ",
-   "away": "ニース",
-   "venue": "スタジアム・ド・トゥールーズ",
    "status": "SCHEDULED",
    "tbd": true
   },
@@ -10703,6 +10472,60 @@ window.SCHEDULE_DATA = {
    "venue": "セルハースト・パーク",
    "status": "SCHEDULED",
    "tbd": true
+  },
+  {
+   "league": "FL1",
+   "matchday": 17,
+   "utc": "2027-01-23T16:15:00Z",
+   "home": "リール",
+   "away": "パリＦＣ",
+   "venue": "スタッド・ピエール・モーロワ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 17,
+   "utc": "2027-01-23T19:45:00Z",
+   "home": "ランス",
+   "away": "ブレスト",
+   "venue": "スタッド・ボラール＝ドレリス",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 17,
+   "utc": "2027-01-23T19:45:00Z",
+   "home": "ル・マン",
+   "away": "アンジェ",
+   "venue": "ＭＭＡレナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 17,
+   "utc": "2027-01-23T19:45:00Z",
+   "home": "トゥールーズ",
+   "away": "ニース",
+   "venue": "スタジアム・ド・トゥールーズ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 17,
+   "utc": "2027-01-23T19:45:00Z",
+   "home": "パリ・サンジェルマン",
+   "away": "オセール",
+   "venue": "パルク・デ・プランス",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 17,
+   "utc": "2027-01-24T14:00:00Z",
+   "home": "ル・アーヴル",
+   "away": "レンヌ",
+   "venue": "スタッド・オセアン",
+   "status": "SCHEDULED"
   },
   {
    "league": "PD",
@@ -10903,6 +10726,24 @@ window.SCHEDULE_DATA = {
    "venue": "ウ・パワー・スタジアム",
    "status": "SCHEDULED",
    "tbd": true
+  },
+  {
+   "league": "FL1",
+   "matchday": 17,
+   "utc": "2027-01-24T16:15:00Z",
+   "home": "ロリアン",
+   "away": "マルセイユ",
+   "venue": "スタッド・デュ・ムストワール",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "FL1",
+   "matchday": 17,
+   "utc": "2027-01-24T19:45:00Z",
+   "home": "ストラスブール",
+   "away": "リヨン",
+   "venue": "スタッド・ド・ラ・メノー",
+   "status": "SCHEDULED"
   },
   {
    "league": "BL1",
@@ -11725,28 +11566,9 @@ window.SCHEDULE_DATA = {
    "league": "PD",
    "matchday": 23,
    "utc": "2027-02-07T14:00:00Z",
-   "home": "レアル・ソシエダ",
-   "away": "レアル・マドリード",
-   "venue": "レアレ・アレーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 23,
-   "utc": "2027-02-07T14:00:00Z",
    "home": "バレンシア",
    "away": "ラシン・サンタンデール",
    "venue": "メスタージャ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PD",
-   "matchday": 23,
-   "utc": "2027-02-07T14:00:00Z",
-   "home": "バルセロナ",
-   "away": "アトレティコ・マドリード",
    "status": "SCHEDULED",
    "tbd": true
   },
@@ -12232,12 +12054,11 @@ window.SCHEDULE_DATA = {
   {
    "league": "J1",
    "matchday": 21,
-   "utc": "2027-02-14T06:00:00Z",
+   "utc": "2027-02-14T05:00:00Z",
    "home": "東京ヴェルディ",
    "away": "浦和レッズ",
    "venue": "ＭＵＦＧスタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PD",
@@ -12466,8 +12287,7 @@ window.SCHEDULE_DATA = {
    "home": "ＦＣ東京",
    "away": "Ｖ・ファーレン長崎",
    "venue": "ＭＵＦＧスタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "J1",
@@ -13031,6 +12851,15 @@ window.SCHEDULE_DATA = {
   {
    "league": "J1",
    "matchday": 23,
+   "utc": "2027-02-27T04:55:00Z",
+   "home": "川崎フロンターレ",
+   "away": "ＦＣ町田ゼルビア",
+   "venue": "ＭＵＦＧスタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "J1",
+   "matchday": 23,
    "utc": "2027-02-27T06:00:00Z",
    "home": "ファジアーノ岡山",
    "away": "鹿島アントラーズ",
@@ -13075,16 +12904,6 @@ window.SCHEDULE_DATA = {
    "home": "京都サンガF.C.",
    "away": "東京ヴェルディ",
    "venue": "サンガスタジアム by ＫＹＯＣＥＲＡ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "J1",
-   "matchday": 23,
-   "utc": "2027-02-27T06:00:00Z",
-   "home": "川崎フロンターレ",
-   "away": "ＦＣ町田ゼルビア",
-   "venue": "ＭＵＦＧスタジアム",
    "status": "SCHEDULED",
    "tbd": true
   },

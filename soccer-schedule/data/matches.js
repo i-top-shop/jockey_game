@@ -1,6 +1,6 @@
 // scripts/update*.mjs により自動生成。手で編集しないこと。
 window.SCHEDULE_DATA = {
- "generatedAt": "2026-10-09T22:55:55.950Z",
+ "generatedAt": "2026-12-05T12:10:41.098Z",
  "sample": false,
  "leagues": [
   {
@@ -3196,7 +3196,7 @@ window.SCHEDULE_DATA = {
    "home": "アーセナル",
    "away": "リーズ",
    "venue": "エミレーツ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3268,7 +3268,7 @@ window.SCHEDULE_DATA = {
    "home": "サンダーランド",
    "away": "ブライトン",
    "venue": "スタジアム・オブ・ライト",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3277,7 +3277,7 @@ window.SCHEDULE_DATA = {
    "home": "チェルシー",
    "away": "ボーンマス",
    "venue": "スタンフォード・ブリッジ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3286,7 +3286,7 @@ window.SCHEDULE_DATA = {
    "home": "イプスウィッチ",
    "away": "フラム",
    "venue": "ポートマン・ロード",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3295,7 +3295,7 @@ window.SCHEDULE_DATA = {
    "home": "アストン・ヴィラ",
    "away": "ブレントフォード",
    "venue": "ヴィラ・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3348,7 +3348,7 @@ window.SCHEDULE_DATA = {
    "home": "マンチェスター・ユナイテッド",
    "away": "トッテナム",
    "venue": "オールド・トラッフォード",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3474,7 +3474,7 @@ window.SCHEDULE_DATA = {
    "home": "ハル・シティ",
    "away": "エヴァートン",
    "venue": "ＭＫＭスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3483,7 +3483,7 @@ window.SCHEDULE_DATA = {
    "home": "クリスタル・パレス",
    "away": "ノッティンガム・フォレスト",
    "venue": "セルハースト・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3546,7 +3546,7 @@ window.SCHEDULE_DATA = {
    "home": "リヴァプール",
    "away": "マンチェスター・シティ",
    "venue": "アンフィールド",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -3626,7 +3626,7 @@ window.SCHEDULE_DATA = {
    "home": "コベントリー",
    "away": "ニューカッスル",
    "venue": "ＣＢＳアリーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "BL1",
@@ -3752,7 +3752,7 @@ window.SCHEDULE_DATA = {
    "home": "エヴァートン",
    "away": "チェルシー",
    "venue": "ヒル・ディキンソン・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3824,7 +3824,7 @@ window.SCHEDULE_DATA = {
    "home": "フラム",
    "away": "ハル・シティ",
    "venue": "クレイヴン・コテージ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3833,7 +3833,7 @@ window.SCHEDULE_DATA = {
    "home": "マンチェスター・シティ",
    "away": "イプスウィッチ",
    "venue": "エティハド・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3842,7 +3842,7 @@ window.SCHEDULE_DATA = {
    "home": "ブレントフォード",
    "away": "リヴァプール",
    "venue": "Gtechコミュニティ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -3895,7 +3895,7 @@ window.SCHEDULE_DATA = {
    "home": "ニューカッスル",
    "away": "アストン・ヴィラ",
    "venue": "セント・ジェームズ・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -3985,7 +3985,7 @@ window.SCHEDULE_DATA = {
    "home": "ボーンマス",
    "away": "サンダーランド",
    "venue": "バイタリティ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -3994,7 +3994,7 @@ window.SCHEDULE_DATA = {
    "home": "リーズ",
    "away": "マンチェスター・ユナイテッド",
    "venue": "エランド・ロード",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4003,7 +4003,7 @@ window.SCHEDULE_DATA = {
    "home": "ブライトン",
    "away": "クリスタル・パレス",
    "venue": "アメックス・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4075,7 +4075,7 @@ window.SCHEDULE_DATA = {
    "home": "ノッティンガム・フォレスト",
    "away": "アーセナル",
    "venue": "シティ・グラウンド",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4156,7 +4156,7 @@ window.SCHEDULE_DATA = {
    "home": "トッテナム",
    "away": "コベントリー",
    "venue": "トッテナム・ホットスパー・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J2",
@@ -4309,7 +4309,7 @@ window.SCHEDULE_DATA = {
    "home": "イプスウィッチ",
    "away": "ノッティンガム・フォレスト",
    "venue": "ポートマン・ロード",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -4363,7 +4363,7 @@ window.SCHEDULE_DATA = {
    "home": "アストン・ヴィラ",
    "away": "マンチェスター・シティ",
    "venue": "ヴィラ・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4444,7 +4444,7 @@ window.SCHEDULE_DATA = {
    "home": "アーセナル",
    "away": "エヴァートン",
    "venue": "エミレーツ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4453,7 +4453,7 @@ window.SCHEDULE_DATA = {
    "home": "コベントリー",
    "away": "フラム",
    "venue": "ＣＢＳアリーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -4507,7 +4507,7 @@ window.SCHEDULE_DATA = {
    "home": "チェルシー",
    "away": "トッテナム",
    "venue": "スタンフォード・ブリッジ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -4624,7 +4624,7 @@ window.SCHEDULE_DATA = {
    "home": "リヴァプール",
    "away": "ブライトン",
    "venue": "アンフィールド",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4633,7 +4633,7 @@ window.SCHEDULE_DATA = {
    "home": "クリスタル・パレス",
    "away": "ニューカッスル",
    "venue": "セルハースト・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4642,7 +4642,7 @@ window.SCHEDULE_DATA = {
    "home": "マンチェスター・ユナイテッド",
    "away": "ボーンマス",
    "venue": "オールド・トラッフォード",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -4651,7 +4651,7 @@ window.SCHEDULE_DATA = {
    "home": "ハル・シティ",
    "away": "ブレントフォード",
    "venue": "ＭＫＭスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4741,7 +4741,7 @@ window.SCHEDULE_DATA = {
    "home": "サンダーランド",
    "away": "リーズ",
    "venue": "スタジアム・オブ・ライト",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -4992,7 +4992,7 @@ window.SCHEDULE_DATA = {
    "home": "チェルシー",
    "away": "マンチェスター・ユナイテッド",
    "venue": "スタンフォード・ブリッジ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -5064,7 +5064,7 @@ window.SCHEDULE_DATA = {
    "home": "マンチェスター・シティ",
    "away": "ブライトン",
    "venue": "エティハド・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5073,7 +5073,7 @@ window.SCHEDULE_DATA = {
    "home": "ボーンマス",
    "away": "リーズ",
    "venue": "バイタリティ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5082,7 +5082,7 @@ window.SCHEDULE_DATA = {
    "home": "コベントリー",
    "away": "サンダーランド",
    "venue": "ＣＢＳアリーナ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5091,7 +5091,7 @@ window.SCHEDULE_DATA = {
    "home": "ハル・シティ",
    "away": "イプスウィッチ",
    "venue": "ＭＫＭスタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5100,7 +5100,7 @@ window.SCHEDULE_DATA = {
    "home": "ブレントフォード",
    "away": "ノッティンガム・フォレスト",
    "venue": "Gtechコミュニティ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PD",
@@ -5153,7 +5153,7 @@ window.SCHEDULE_DATA = {
    "home": "トッテナム",
    "away": "クリスタル・パレス",
    "venue": "トッテナム・ホットスパー・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5206,7 +5206,7 @@ window.SCHEDULE_DATA = {
    "home": "アストン・ヴィラ",
    "away": "フラム",
    "venue": "ヴィラ・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5332,7 +5332,7 @@ window.SCHEDULE_DATA = {
    "home": "リヴァプール",
    "away": "アーセナル",
    "venue": "アンフィールド",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5413,7 +5413,7 @@ window.SCHEDULE_DATA = {
    "home": "ニューカッスル",
    "away": "エヴァートン",
    "venue": "セント・ジェームズ・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J2",
@@ -5458,7 +5458,7 @@ window.SCHEDULE_DATA = {
    "home": "エヴァートン",
    "away": "コベントリー",
    "venue": "ヒル・ディキンソン・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "J1",
@@ -5521,7 +5521,7 @@ window.SCHEDULE_DATA = {
    "home": "リーズ",
    "away": "トッテナム",
    "venue": "エランド・ロード",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5584,7 +5584,7 @@ window.SCHEDULE_DATA = {
    "home": "アーセナル",
    "away": "ハル・シティ",
    "venue": "エミレーツ・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5593,7 +5593,7 @@ window.SCHEDULE_DATA = {
    "home": "フラム",
    "away": "ニューカッスル",
    "venue": "クレイヴン・コテージ",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5629,7 +5629,7 @@ window.SCHEDULE_DATA = {
    "home": "ノッティンガム・フォレスト",
    "away": "マンチェスター・シティ",
    "venue": "シティ・グラウンド",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "FL1",
@@ -5819,7 +5819,7 @@ window.SCHEDULE_DATA = {
    "home": "クリスタル・パレス",
    "away": "リヴァプール",
    "venue": "セルハースト・パーク",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5828,7 +5828,7 @@ window.SCHEDULE_DATA = {
    "home": "サンダーランド",
    "away": "チェルシー",
    "venue": "スタジアム・オブ・ライト",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5837,7 +5837,7 @@ window.SCHEDULE_DATA = {
    "home": "イプスウィッチ",
    "away": "ボーンマス",
    "venue": "ポートマン・ロード",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "PL",
@@ -5846,7 +5846,7 @@ window.SCHEDULE_DATA = {
    "home": "ブライトン",
    "away": "ブレントフォード",
    "venue": "アメックス・スタジアム",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -5927,7 +5927,7 @@ window.SCHEDULE_DATA = {
    "home": "マンチェスター・ユナイテッド",
    "away": "アストン・ヴィラ",
    "venue": "オールド・トラッフォード",
-   "status": "SCHEDULED"
+   "status": "FINISHED"
   },
   {
    "league": "SA",
@@ -6614,6 +6614,15 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "PL",
+   "matchday": 12,
+   "utc": "2026-11-27T20:00:00Z",
+   "home": "ノッティンガム・フォレスト",
+   "away": "チェルシー",
+   "venue": "シティ・グラウンド",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "J1",
    "matchday": 17,
    "utc": "2026-11-28T05:00:00Z",
@@ -6710,28 +6719,7 @@ window.SCHEDULE_DATA = {
    "home": "リーズ",
    "away": "コベントリー",
    "venue": "エランド・ロード",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 12,
-   "utc": "2026-11-28T15:00:00Z",
-   "home": "イプスウィッチ",
-   "away": "アストン・ヴィラ",
-   "venue": "ポートマン・ロード",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 12,
-   "utc": "2026-11-28T15:00:00Z",
-   "home": "アーセナル",
-   "away": "マンチェスター・シティ",
-   "venue": "エミレーツ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -6740,68 +6728,7 @@ window.SCHEDULE_DATA = {
    "home": "マンチェスター・ユナイテッド",
    "away": "ブレントフォード",
    "venue": "オールド・トラッフォード",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 12,
-   "utc": "2026-11-28T15:00:00Z",
-   "home": "エヴァートン",
-   "away": "リヴァプール",
-   "venue": "ヒル・ディキンソン・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 12,
-   "utc": "2026-11-28T15:00:00Z",
-   "home": "フラム",
-   "away": "ボーンマス",
-   "venue": "クレイヴン・コテージ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 12,
-   "utc": "2026-11-28T15:00:00Z",
-   "home": "ノッティンガム・フォレスト",
-   "away": "チェルシー",
-   "venue": "シティ・グラウンド",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 12,
-   "utc": "2026-11-28T15:00:00Z",
-   "home": "ブライトン",
-   "away": "ニューカッスル",
-   "venue": "アメックス・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 12,
-   "utc": "2026-11-28T15:00:00Z",
-   "home": "サンダーランド",
-   "away": "トッテナム",
-   "venue": "スタジアム・オブ・ライト",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 12,
-   "utc": "2026-11-28T15:00:00Z",
-   "home": "クリスタル・パレス",
-   "away": "ハル・シティ",
-   "venue": "セルハースト・パーク",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "FL1",
@@ -6828,6 +6755,15 @@ window.SCHEDULE_DATA = {
    "home": "シュトゥットガルト",
    "away": "フランクフルト",
    "venue": "ＭＨＰアレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 12,
+   "utc": "2026-11-28T17:30:00Z",
+   "home": "イプスウィッチ",
+   "away": "アストン・ヴィラ",
+   "venue": "ポートマン・ロード",
    "status": "SCHEDULED"
   },
   {
@@ -6936,6 +6872,15 @@ window.SCHEDULE_DATA = {
    "home": "ウディネーゼ",
    "away": "フィオレンティーナ",
    "venue": "ブルーエナジー・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 12,
+   "utc": "2026-11-29T12:00:00Z",
+   "home": "エヴァートン",
+   "away": "リヴァプール",
+   "venue": "ヒル・ディキンソン・スタジアム",
    "status": "SCHEDULED"
   },
   {
@@ -7056,6 +7001,42 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "PL",
+   "matchday": 12,
+   "utc": "2026-11-29T14:05:00Z",
+   "home": "フラム",
+   "away": "ボーンマス",
+   "venue": "クレイヴン・コテージ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 12,
+   "utc": "2026-11-29T14:05:00Z",
+   "home": "ブライトン",
+   "away": "ニューカッスル",
+   "venue": "アメックス・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 12,
+   "utc": "2026-11-29T14:05:00Z",
+   "home": "サンダーランド",
+   "away": "トッテナム",
+   "venue": "スタジアム・オブ・ライト",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 12,
+   "utc": "2026-11-29T14:05:00Z",
+   "home": "クリスタル・パレス",
+   "away": "ハル・シティ",
+   "venue": "セルハースト・パーク",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "BL1",
    "matchday": 11,
    "utc": "2026-11-29T14:30:00Z",
@@ -7080,6 +7061,15 @@ window.SCHEDULE_DATA = {
    "home": "ホッフェンハイム",
    "away": "アウクスブルク",
    "venue": "プレゼロ・アレーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 12,
+   "utc": "2026-11-29T16:30:00Z",
+   "home": "アーセナル",
+   "away": "マンチェスター・シティ",
+   "venue": "エミレーツ・スタジアム",
    "status": "SCHEDULED"
   },
   {
@@ -7139,102 +7129,92 @@ window.SCHEDULE_DATA = {
   {
    "league": "PL",
    "matchday": 13,
-   "utc": "2026-12-02T20:00:00Z",
-   "home": "トッテナム",
-   "away": "フラム",
-   "venue": "トッテナム・ホットスパー・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 13,
-   "utc": "2026-12-02T20:00:00Z",
-   "home": "リヴァプール",
-   "away": "サンダーランド",
-   "venue": "アンフィールド",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 13,
-   "utc": "2026-12-02T20:00:00Z",
-   "home": "ハル・シティ",
-   "away": "ノッティンガム・フォレスト",
-   "venue": "ＭＫＭスタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 13,
-   "utc": "2026-12-02T20:00:00Z",
-   "home": "チェルシー",
-   "away": "クリスタル・パレス",
-   "venue": "スタンフォード・ブリッジ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 13,
-   "utc": "2026-12-02T20:00:00Z",
-   "home": "アストン・ヴィラ",
-   "away": "エヴァートン",
-   "venue": "ヴィラ・パーク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 13,
-   "utc": "2026-12-02T20:00:00Z",
-   "home": "ブレントフォード",
-   "away": "アーセナル",
-   "venue": "Gtechコミュニティ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 13,
-   "utc": "2026-12-02T20:00:00Z",
+   "utc": "2026-12-01T20:00:00Z",
    "home": "コベントリー",
    "away": "イプスウィッチ",
    "venue": "ＣＢＳアリーナ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
    "matchday": 13,
-   "utc": "2026-12-02T20:00:00Z",
+   "utc": "2026-12-02T19:30:00Z",
+   "home": "リヴァプール",
+   "away": "サンダーランド",
+   "venue": "アンフィールド",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 13,
+   "utc": "2026-12-02T19:30:00Z",
+   "home": "ハル・シティ",
+   "away": "ノッティンガム・フォレスト",
+   "venue": "ＭＫＭスタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 13,
+   "utc": "2026-12-02T19:30:00Z",
+   "home": "チェルシー",
+   "away": "クリスタル・パレス",
+   "venue": "スタンフォード・ブリッジ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 13,
+   "utc": "2026-12-02T19:30:00Z",
    "home": "マンチェスター・シティ",
    "away": "リーズ",
    "venue": "エティハド・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
    "matchday": 13,
-   "utc": "2026-12-02T20:00:00Z",
+   "utc": "2026-12-02T20:15:00Z",
+   "home": "アストン・ヴィラ",
+   "away": "エヴァートン",
+   "venue": "ヴィラ・パーク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 13,
+   "utc": "2026-12-02T20:15:00Z",
+   "home": "ブレントフォード",
+   "away": "アーセナル",
+   "venue": "Gtechコミュニティ・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 13,
+   "utc": "2026-12-02T20:15:00Z",
    "home": "ニューカッスル",
    "away": "マンチェスター・ユナイテッド",
    "venue": "セント・ジェームズ・パーク",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
    "matchday": 13,
-   "utc": "2026-12-02T20:00:00Z",
+   "utc": "2026-12-02T20:15:00Z",
    "home": "ボーンマス",
    "away": "ブライトン",
    "venue": "バイタリティ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 13,
+   "utc": "2026-12-03T20:00:00Z",
+   "home": "トッテナム",
+   "away": "フラム",
+   "venue": "トッテナム・ホットスパー・スタジアム",
+   "status": "SCHEDULED"
   },
   {
    "league": "J1",
@@ -7306,6 +7286,15 @@ window.SCHEDULE_DATA = {
    "home": "Ｖ・ファーレン長崎",
    "away": "清水エスパルス",
    "venue": "PEACE STADIUM Connected by SoftBank",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 14,
+   "utc": "2026-12-05T12:30:00Z",
+   "home": "チェルシー",
+   "away": "リヴァプール",
+   "venue": "スタンフォード・ブリッジ",
    "status": "SCHEDULED"
   },
   {
@@ -7501,21 +7490,10 @@ window.SCHEDULE_DATA = {
    "league": "PL",
    "matchday": 14,
    "utc": "2026-12-05T15:00:00Z",
-   "home": "トッテナム",
-   "away": "アーセナル",
-   "venue": "トッテナム・ホットスパー・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 14,
-   "utc": "2026-12-05T15:00:00Z",
    "home": "マンチェスター・ユナイテッド",
    "away": "コベントリー",
    "venue": "オールド・トラッフォード",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -7524,38 +7502,7 @@ window.SCHEDULE_DATA = {
    "home": "リーズ",
    "away": "イプスウィッチ",
    "venue": "エランド・ロード",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 14,
-   "utc": "2026-12-05T15:00:00Z",
-   "home": "ニューカッスル",
-   "away": "サンダーランド",
-   "venue": "セント・ジェームズ・パーク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 14,
-   "utc": "2026-12-05T15:00:00Z",
-   "home": "チェルシー",
-   "away": "リヴァプール",
-   "venue": "スタンフォード・ブリッジ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 14,
-   "utc": "2026-12-05T15:00:00Z",
-   "home": "ブレントフォード",
-   "away": "マンチェスター・シティ",
-   "venue": "Gtechコミュニティ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -7564,8 +7511,7 @@ window.SCHEDULE_DATA = {
    "home": "ボーンマス",
    "away": "ハル・シティ",
    "venue": "バイタリティ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -7574,28 +7520,7 @@ window.SCHEDULE_DATA = {
    "home": "アストン・ヴィラ",
    "away": "クリスタル・パレス",
    "venue": "ヴィラ・パーク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 14,
-   "utc": "2026-12-05T15:00:00Z",
-   "home": "ノッティンガム・フォレスト",
-   "away": "ブライトン",
-   "venue": "シティ・グラウンド",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 14,
-   "utc": "2026-12-05T15:00:00Z",
-   "home": "エヴァートン",
-   "away": "フラム",
-   "venue": "ヒル・ディキンソン・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "SA",
@@ -7607,12 +7532,30 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "PL",
+   "matchday": 14,
+   "utc": "2026-12-05T17:30:00Z",
+   "home": "ノッティンガム・フォレスト",
+   "away": "ブライトン",
+   "venue": "シティ・グラウンド",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "SA",
    "matchday": 14,
    "utc": "2026-12-05T19:45:00Z",
    "home": "ナポリ",
    "away": "レッチェ",
    "venue": "スタディオ・マラドーナ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 14,
+   "utc": "2026-12-05T20:00:00Z",
+   "home": "ブレントフォード",
+   "away": "マンチェスター・シティ",
+   "venue": "Gtechコミュニティ・スタジアム",
    "status": "SCHEDULED"
   },
   {
@@ -7760,12 +7703,39 @@ window.SCHEDULE_DATA = {
    "tbd": true
   },
   {
+   "league": "PL",
+   "matchday": 14,
+   "utc": "2026-12-06T14:00:00Z",
+   "home": "ニューカッスル",
+   "away": "サンダーランド",
+   "venue": "セント・ジェームズ・パーク",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 14,
+   "utc": "2026-12-06T14:00:00Z",
+   "home": "エヴァートン",
+   "away": "フラム",
+   "venue": "ヒル・ディキンソン・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "SA",
    "matchday": 14,
    "utc": "2026-12-06T14:00:00Z",
    "home": "ラツィオ",
    "away": "アタランタ",
    "venue": "スタディオ・オリンピコ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 14,
+   "utc": "2026-12-06T16:30:00Z",
+   "home": "トッテナム",
+   "away": "アーセナル",
+   "venue": "トッテナム・ホットスパー・スタジアム",
    "status": "SCHEDULED"
   },
   {
@@ -8032,81 +8002,10 @@ window.SCHEDULE_DATA = {
    "league": "PL",
    "matchday": 15,
    "utc": "2026-12-12T15:00:00Z",
-   "home": "サンダーランド",
-   "away": "ノッティンガム・フォレスト",
-   "venue": "スタジアム・オブ・ライト",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 15,
-   "utc": "2026-12-12T15:00:00Z",
-   "home": "クリスタル・パレス",
-   "away": "マンチェスター・ユナイテッド",
-   "venue": "セルハースト・パーク",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 15,
-   "utc": "2026-12-12T15:00:00Z",
-   "home": "ハル・シティ",
-   "away": "トッテナム",
-   "venue": "ＭＫＭスタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 15,
-   "utc": "2026-12-12T15:00:00Z",
-   "home": "ブライトン",
-   "away": "エヴァートン",
-   "venue": "アメックス・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 15,
-   "utc": "2026-12-12T15:00:00Z",
    "home": "イプスウィッチ",
    "away": "ニューカッスル",
    "venue": "ポートマン・ロード",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 15,
-   "utc": "2026-12-12T15:00:00Z",
-   "home": "コベントリー",
-   "away": "アストン・ヴィラ",
-   "venue": "ＣＢＳアリーナ",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 15,
-   "utc": "2026-12-12T15:00:00Z",
-   "home": "アーセナル",
-   "away": "ボーンマス",
-   "venue": "エミレーツ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 15,
-   "utc": "2026-12-12T15:00:00Z",
-   "home": "マンチェスター・シティ",
-   "away": "チェルシー",
-   "venue": "エティハド・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -8115,8 +8014,7 @@ window.SCHEDULE_DATA = {
    "home": "リヴァプール",
    "away": "リーズ",
    "venue": "アンフィールド",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -8125,8 +8023,7 @@ window.SCHEDULE_DATA = {
    "home": "フラム",
    "away": "ブレントフォード",
    "venue": "クレイヴン・コテージ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "SA",
@@ -8135,6 +8032,15 @@ window.SCHEDULE_DATA = {
    "home": "レッチェ",
    "away": "サッスオーロ",
    "venue": "ヴィア・デル・マーレ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 15,
+   "utc": "2026-12-12T17:30:00Z",
+   "home": "マンチェスター・シティ",
+   "away": "チェルシー",
+   "venue": "エティハド・スタジアム",
    "status": "SCHEDULED"
   },
   {
@@ -8318,6 +8224,33 @@ window.SCHEDULE_DATA = {
    "tbd": true
   },
   {
+   "league": "PL",
+   "matchday": 15,
+   "utc": "2026-12-13T14:00:00Z",
+   "home": "サンダーランド",
+   "away": "ノッティンガム・フォレスト",
+   "venue": "スタジアム・オブ・ライト",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 15,
+   "utc": "2026-12-13T14:00:00Z",
+   "home": "ブライトン",
+   "away": "エヴァートン",
+   "venue": "アメックス・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 15,
+   "utc": "2026-12-13T14:00:00Z",
+   "home": "アーセナル",
+   "away": "ボーンマス",
+   "venue": "エミレーツ・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "SA",
    "matchday": 15,
    "utc": "2026-12-13T14:00:00Z",
@@ -8327,12 +8260,30 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "PL",
+   "matchday": 15,
+   "utc": "2026-12-13T16:30:00Z",
+   "home": "コベントリー",
+   "away": "アストン・ヴィラ",
+   "venue": "ＣＢＳアリーナ",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "SA",
    "matchday": 15,
    "utc": "2026-12-13T17:00:00Z",
    "home": "パルマ",
    "away": "フィオレンティーナ",
    "venue": "エンニオ・タルディーニ",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 15,
+   "utc": "2026-12-13T19:00:00Z",
+   "home": "クリスタル・パレス",
+   "away": "マンチェスター・ユナイテッド",
+   "venue": "セルハースト・パーク",
    "status": "SCHEDULED"
   },
   {
@@ -8369,6 +8320,15 @@ window.SCHEDULE_DATA = {
    "home": "ユヴェントス",
    "away": "モンツァ",
    "venue": "アリアンツ・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 15,
+   "utc": "2026-12-14T20:00:00Z",
+   "home": "ハル・シティ",
+   "away": "トッテナム",
+   "venue": "ＭＫＭスタジアム",
    "status": "SCHEDULED"
   },
   {
@@ -8480,6 +8440,15 @@ window.SCHEDULE_DATA = {
    "status": "SCHEDULED"
   },
   {
+   "league": "PL",
+   "matchday": 16,
+   "utc": "2026-12-19T12:30:00Z",
+   "home": "ブレントフォード",
+   "away": "ニューカッスル",
+   "venue": "Gtechコミュニティ・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "BL1",
    "matchday": 14,
    "utc": "2026-12-19T14:00:00Z",
@@ -8576,38 +8545,7 @@ window.SCHEDULE_DATA = {
    "home": "リーズ",
    "away": "フラム",
    "venue": "エランド・ロード",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 16,
-   "utc": "2026-12-19T15:00:00Z",
-   "home": "ブライトン",
-   "away": "イプスウィッチ",
-   "venue": "アメックス・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 16,
-   "utc": "2026-12-19T15:00:00Z",
-   "home": "ノッティンガム・フォレスト",
-   "away": "エヴァートン",
-   "venue": "シティ・グラウンド",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 16,
-   "utc": "2026-12-19T15:00:00Z",
-   "home": "ブレントフォード",
-   "away": "ニューカッスル",
-   "venue": "Gtechコミュニティ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -8616,18 +8554,7 @@ window.SCHEDULE_DATA = {
    "home": "マンチェスター・シティ",
    "away": "ハル・シティ",
    "venue": "エティハド・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 16,
-   "utc": "2026-12-19T15:00:00Z",
-   "home": "サンダーランド",
-   "away": "クリスタル・パレス",
-   "venue": "スタジアム・オブ・ライト",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
@@ -8636,38 +8563,16 @@ window.SCHEDULE_DATA = {
    "home": "ボーンマス",
    "away": "コベントリー",
    "venue": "バイタリティ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",
    "matchday": 16,
-   "utc": "2026-12-19T15:00:00Z",
-   "home": "アーセナル",
-   "away": "マンチェスター・ユナイテッド",
-   "venue": "エミレーツ・スタジアム",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 16,
-   "utc": "2026-12-19T15:00:00Z",
+   "utc": "2026-12-19T17:30:00Z",
    "home": "リヴァプール",
    "away": "トッテナム",
    "venue": "アンフィールド",
-   "status": "SCHEDULED",
-   "tbd": true
-  },
-  {
-   "league": "PL",
-   "matchday": 16,
-   "utc": "2026-12-19T15:00:00Z",
-   "home": "チェルシー",
-   "away": "アストン・ヴィラ",
-   "venue": "スタンフォード・ブリッジ",
-   "status": "SCHEDULED",
-   "tbd": true
+   "status": "SCHEDULED"
   },
   {
    "league": "PD",
@@ -8769,6 +8674,33 @@ window.SCHEDULE_DATA = {
    "tbd": true
   },
   {
+   "league": "PL",
+   "matchday": 16,
+   "utc": "2026-12-20T14:00:00Z",
+   "home": "ブライトン",
+   "away": "イプスウィッチ",
+   "venue": "アメックス・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 16,
+   "utc": "2026-12-20T14:00:00Z",
+   "home": "ノッティンガム・フォレスト",
+   "away": "エヴァートン",
+   "venue": "シティ・グラウンド",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 16,
+   "utc": "2026-12-20T14:00:00Z",
+   "home": "サンダーランド",
+   "away": "クリスタル・パレス",
+   "venue": "スタジアム・オブ・ライト",
+   "status": "SCHEDULED"
+  },
+  {
    "league": "SA",
    "matchday": 16,
    "utc": "2026-12-20T14:00:00Z",
@@ -8867,6 +8799,24 @@ window.SCHEDULE_DATA = {
    "venue": "ピエルルイジ・ペンツォ",
    "status": "SCHEDULED",
    "tbd": true
+  },
+  {
+   "league": "PL",
+   "matchday": 16,
+   "utc": "2026-12-20T16:30:00Z",
+   "home": "アーセナル",
+   "away": "マンチェスター・ユナイテッド",
+   "venue": "エミレーツ・スタジアム",
+   "status": "SCHEDULED"
+  },
+  {
+   "league": "PL",
+   "matchday": 16,
+   "utc": "2026-12-21T20:00:00Z",
+   "home": "チェルシー",
+   "away": "アストン・ヴィラ",
+   "venue": "スタンフォード・ブリッジ",
+   "status": "SCHEDULED"
   },
   {
    "league": "PL",

@@ -68,13 +68,16 @@ if (args.only !== "finalize" && fs.existsSync(CORR)) {
 
 // ---- 仕上げ: 消化状況の判定 ----
 const now = Date.now();
-let fin = 0, reopened = 0;
+let fin = 0, finProvisional = 0, reopened = 0;
 for (const m of data.matches) {
   const t = new Date(m.utc).getTime();
   if (!m.tbd && m.status === "SCHEDULED" && t + 150 * 60e3 < now) { m.status = "FINISHED"; fin++; }
+  // 個別日時を取得できないまま1週間以上過ぎた節は消化済みとみなす（日付は暫定のまま＝時刻未定表示を残す）。
+  // 延期された試合は補正ファイルで status:"POSTPONED" にしておけば対象外。
+  else if (m.tbd && m.status === "SCHEDULED" && t + 7 * 86400e3 < now) { m.status = "FINISHED"; finProvisional++; }
   else if (m.status === "FINISHED" && t > now) { m.status = "SCHEDULED"; reopened++; } // 日程が後ろ倒しになった試合
 }
-log.push(`仕上げ: キックオフ経過により終了扱い${fin} / 未来日程に戻した${reopened}`);
+log.push(`仕上げ: キックオフ経過により終了扱い${fin} / 暫定日付のまま終了扱い${finProvisional} / 未来日程に戻した${reopened}`);
 saveData(DATA, fs, data);
 console.log(log.join("\n"));
 console.log(`✔ ${DATA} を更新（全${data.matches.length}試合、終了${data.matches.filter(m => m.status === "FINISHED").length}）`);

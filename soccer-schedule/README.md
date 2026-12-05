@@ -22,44 +22,50 @@
 
 `data/matches.js` には **2026-27シーズンの実際の日程 全2,170試合** を収録済み
 （Ｊ１ 380・Ｊ２札幌 38・プレミア 380・ラリーガ 380・セリエＡ 380・ブンデス 306・リーグアン 306）。
-2026-10-10 時点までの消化状況（終了／未消化）と確定キックオフ日時を反映。スコアは収録しない。
+2026-12-05 時点までの消化状況（終了／未消化）と確定キックオフ日時を反映。スコアは収録しない。
 
 ### 収録内容と精度
 
-- **Ｊ１・Ｊ２**: Ｊリーグ公式サイトの日程から自動生成されている
-  [j-schedule-ics-maker](https://github.com/takahashimasaki4biz/j-schedule-ics-maker)
-  のクラブ別ICSを全クラブぶん突合して復元（ホーム側・アウェイ側の二重記録が全試合一致することを検証済み）。
-  終了済みかどうかは報道各社の検索結果から反映（スコアは収録しない）。
-  第20節 京都×岡山はＪリーグ公式でも「日程未定」のため、その旨表示している
-- **欧州5リーグ**: 全節の対戦カードと開催日は [openfootball](https://github.com/openfootball) の公式日程データ（週次更新）。
-  放送編成で確定済みの節は openfootball と各リーグ公式発表・報道の確報（`data/corrections/`）で個別キックオフ日時に補正済み
+- **対戦カード・節・開催日の骨格**: 欧州5リーグは [openfootball](https://github.com/openfootball)、Ｊ１・Ｊ２は
+  Ｊリーグ公式日程由来の [j-schedule-ics-maker](https://github.com/takahashimasaki4biz/j-schedule-ics-maker)
+  （どちらも2026年10月中旬以降は更新が止まっているため、以後の更新は下記の方式で行う）
+- **確定キックオフ日時**: プレミアは FPL 公式データ、その他は各リーグ公式発表・クラブ公式・報道の確報を
+  `data/corrections/` に記録して反映（別系統のソースで独立に検証できた行には `verified: true` を付けている）
 - **未確定の節は「時刻未定」表示**（日付は暫定。放送編成の発表で確定していく）
-- Ｗ杯影響によるラリーガ開幕節の延期4試合、セリエＡ第4節のEL日程待ち2試合なども反映済み
+- Ｊリーグの2027年開催分（Ｊ１第21節〜、Ｊ２第23節〜）のキックオフ時刻は、公式が 2026-12-11 に発表予定
 
-### データを最新化する（要ネット接続、Node 18+、APIキー不要）
+### データを最新化する（Node 18+、APIキー不要）
 
 ```bash
-# 1) 欧州5リーグ: openfootball から確定キックオフ日時・消化状況を取り込む
-node scripts/update-europe.mjs
+# A) まとめて更新（推奨）: ESPN の公開APIから全7大会の日時と消化状況を取り込む
+#    ※ site.api.espn.com に届く環境が必要（Claude Code では環境「jockey_game」を選んで実行。自分のPCならそのまま動く）
+node scripts/update-espn.mjs
 
-# 2) Ｊリーグ: 公式日程由来のICS（上流が止まっている間はスキップされる）
-node scripts/update-jleague-ics.mjs
+# B) GitHub にしか届かない環境での代替
+node scripts/update-pl-fpl.mjs        # プレミア: FPL公式データ(GitHubミラー)
+node scripts/update-europe.mjs        # 欧州5リーグ: openfootball（上流が更新されている場合のみ有効）
+node scripts/update-jleague-ics.mjs   # Ｊリーグ: 公式日程由来ICS（上流が空の間は何もしない）
 
-# 3) 補正ファイルの適用と仕上げ（終了判定）。公式発表で分かった日時変更は
-#    data/corrections/YYYY-MM-DD-*.json に書いてから実行する（形式はスクリプト冒頭のコメント参照）
+# C) 補正ファイルの適用と仕上げ（終了判定）。公式発表で分かった日時は
+#    data/corrections/YYYY-MM-DD-*.json に書いてから実行する（形式はスクリプト冒頭のコメント参照）。
+#    適用済みのファイルは data/corrections/applied/ に移る
 node scripts/apply-corrections.mjs
 ```
 
 - どのスクリプトもスコアは書き込まない（ネタバレ防止）。終了判定はキックオフから2時間半経過で自動
-- `update.mjs`（football-data.org のAPIキーを使う旧方式）も残してあるが、通常は上の3本で足りる
-- 日次更新したい場合は cron 等で上記コマンドを回し、`data/matches.js` を配信すればよい
+- `update-espn.mjs` はＪリーグの日時を自動では書き換えない（公式発表が正。ESPNとの差分は報告だけする）
+- `update.mjs`（football-data.org のAPIキーを使う旧方式）も残してある
+- 公開サイトへは、`data/matches.js` を更新して `feat/aaa-phase1` にプッシュすると GitHub Pages に反映される
 
 ## ファイル構成
 
 ```
 index.html                      表示アプリ本体（ゼロ依存）
 data/matches.js                 日程データ（window.SCHEDULE_DATA を定義）
-data/corrections/*.json         公式発表で確認した日時変更の記録（apply-corrections.mjs が適用）
+data/corrections/*.json         公式発表で確認した日時の記録（未適用分）
+data/corrections/applied/       適用済みの補正（履歴）
+scripts/update-espn.mjs         全7大会の更新（ESPN公開API・キー不要）
+scripts/update-pl-fpl.mjs       プレミア更新（FPL公式データのGitHubミラー・キー不要）
 scripts/update-europe.mjs       欧州5リーグ更新（openfootball・キー不要）
 scripts/update-jleague-ics.mjs  Ｊリーグ日程更新（ICS方式・キー不要）
 scripts/apply-corrections.mjs   補正適用＋終了判定の仕上げ

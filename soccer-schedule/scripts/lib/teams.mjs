@@ -89,10 +89,14 @@ export const VENUE = {
 const GENERIC = new Set(["fc","afc","cf","cfc","ac","as","us","ss","ssc","acf","bc","sc","sv","ca","rc","rcd","ud","club","calcio","balompie","futbol","de","del","la","und","1","07","04","05","1899","1909","1913","1907","vfb","tsg","fsv","rb","the","es","ogc","sco","aj","osc","olympique","racing"]);
 const ALIAS = { man: "manchester", inter: "internazionale", gladbach: "monchengladbach", cologne: "koln", munich: "munchen",
   spurs: "tottenham", wolves: "wolverhampton", atleti: "atletico", lyon: "lyonnais", brest: "brestois", rennes: "rennais", psg: "germain",
-  bilbao: "athletic", forest: "forest" };
+  bilbao: "athletic", forest: "forest", hamburg: "hamburger", koeln: "koln", muenchen: "munchen", monchengladbach: "monchengladbach",
+  moenchengladbach: "monchengladbach", utd: "united" };
+// 語単位の別名では区別できない呼び名（"Inter Milan" を AC Milan と取り違えない等）は句ごと置換する
+const PHRASES = [[/\binter\s+milan\b/g, "internazionale"], [/\bparis\s+sg\b/g, "paris saint germain"], [/\bman\s+utd\b/g, "manchester united"]];
 export function tokens(name) {
-  return new Set(String(name).normalize("NFD").replace(/\p{M}/gu, "").toLowerCase()
-    .replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(Boolean)
+  let base = String(name).normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^a-z0-9 ]/g, " ");
+  for (const [re, to] of PHRASES) base = base.replace(re, to);
+  return new Set(base.split(/\s+/).filter(Boolean)
     .map(w => ALIAS[w] || w).filter(w => !GENERIC.has(w)));
 }
 export function buildIndex(names) { return names.map(n => ({ name: n, tok: tokens(n) })); }
@@ -125,6 +129,29 @@ const J_CANON = {};
 export const normJ = s => String(s).normalize("NFKC").replace(/[\s・．.]/g, "").toLowerCase();
 for (const row of J_ALIASES) for (const a of row) J_CANON[normJ(a)] = row[0];
 export function jName(s) { return J_CANON[normJ(s)] || String(s).normalize("NFC").trim(); }
+
+// 英語表記のＪクラブ名（ESPN等）→ 日本語正式名。上から順に最初に当たった規則を採用する
+const J_EN = [
+  [/verdy/i, "東京ヴェルディ"], [/tokyo/i, "ＦＣ東京"],
+  [/kashima/i, "鹿島アントラーズ"], [/urawa/i, "浦和レッズ"], [/kashiwa/i, "柏レイソル"],
+  [/machida/i, "ＦＣ町田ゼルビア"], [/kawasaki/i, "川崎フロンターレ"], [/marinos/i, "横浜Ｆ・マリノス"],
+  [/nagoya/i, "名古屋グランパス"], [/kyoto/i, "京都サンガF.C."], [/gamba/i, "ガンバ大阪"], [/cerezo/i, "セレッソ大阪"],
+  [/kobe/i, "ヴィッセル神戸"], [/hiroshima/i, "サンフレッチェ広島"], [/okayama/i, "ファジアーノ岡山"],
+  [/fukuoka/i, "アビスパ福岡"], [/shimizu/i, "清水エスパルス"], [/mito/i, "水戸ホーリーホック"],
+  [/nagasaki/i, "Ｖ・ファーレン長崎"], [/chiba|\bjef\b/i, "ジェフユナイテッド千葉"],
+  // Ｊ２（札幌と対戦相手）
+  [/consadole|sapporo/i, "北海道コンサドーレ札幌"], [/tokushima/i, "徳島ヴォルティス"], [/niigata/i, "アルビレックス新潟"],
+  [/omiya/i, "ＲＢ大宮アルディージャ"], [/kofu/i, "ヴァンフォーレ甲府"], [/tochigi\s*city/i, "栃木シティ"],
+  [/sendai/i, "ベガルタ仙台"], [/oita/i, "大分トリニータ"], [/miyazaki/i, "テゲバジャーロ宮崎"], [/iwaki/i, "いわきＦＣ"],
+  [/iwata|jubilo/i, "ジュビロ磐田"], [/akita/i, "ブラウブリッツ秋田"], [/yamagata/i, "モンテディオ山形"],
+  [/toyama/i, "カターレ富山"], [/shonan/i, "湘南ベルマーレ"], [/imabari/i, "ＦＣ今治"], [/hachinohe/i, "ヴァンラーレ八戸"],
+  [/tosu/i, "サガン鳥栖"], [/yokohama\s*fc/i, "横浜ＦＣ"], [/fujieda/i, "藤枝ＭＹＦＣ"],
+];
+export function jNameFromEn(en) {
+  const s = String(en).normalize("NFD").replace(/\p{M}/gu, "");
+  for (const [re, ja] of J_EN) if (re.test(s)) return ja;
+  return null;
+}
 
 // ---- 共通 ----
 export const jstToUtc = (date, time) => {

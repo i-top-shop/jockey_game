@@ -5,6 +5,9 @@
 //   node scripts/apply-corrections.mjs               # data/corrections/*.json をすべて適用 → 仕上げ
 //   node scripts/apply-corrections.mjs --only=finalize   # 仕上げ（終了判定）のみ
 //
+// 補正は「その時点の確報」なので一度だけ適用し、適用済みファイルは data/corrections/applied/ へ移す
+// （後日の一括更新で入った新しい日時を、古い補正が巻き戻さないようにするため）。
+//
 // 補正ファイルの形式（WebSearch等で確認した「確定キックオフ日時」「日程変更」を人手またはエージェントが記録）:
 // {
 //   "source": "出所メモ",
@@ -58,6 +61,8 @@ if (args.only !== "finalize" && fs.existsSync(CORR)) {
       ok++;
     }
     log.push(`${f}: 適用${ok} / 該当なし${miss}`);
+    fs.mkdirSync(join(CORR, "applied"), { recursive: true });
+    fs.renameSync(join(CORR, f), join(CORR, "applied", f));
   }
 }
 
